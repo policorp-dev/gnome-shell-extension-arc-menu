@@ -1,0 +1,29 @@
+Index: gnome-shell-extension-arc-menu/schemas/org.gnome.shell.extensions.arcmenu.gschema.xml
+===================================================================
+--- gnome-shell-extension-arc-menu.orig/schemas/org.gnome.shell.extensions.arcmenu.gschema.xml
++++ gnome-shell-extension-arc-menu/schemas/org.gnome.shell.extensions.arcmenu.gschema.xml
+@@ -620,7 +620,7 @@
+       <summary>Text of the menu button.</summary>
+     </key>
+     <key type="s" name="menu-button-icon">
+-      <default>'resource:///org/gnome/shell/extensions/arcmenu/icons/scalable/actions/icon-arcmenu-logo-symbolic.svg'</default>
++      <default>'resource:///org/gnome/shell/extensions/arcmenu/icons/scalable/emblems/menustyle-launcher-symbolic.svg'</default>
+       <summary>ArcMenu button icon</summary>
+       <description>
+         Can be a file path, a resource:/// URI (for bundled icons), or a symbolic icon name.
+@@ -628,7 +628,7 @@
+       </description>
+     </key>
+     <key type="i" name="menu-button-icon-size">
+-      <default>20</default>
++      <default>35</default>
+       <summary>Size of the menu buton icon.</summary>
+     </key>
+     <key type="i" name="menu-button-padding">
+@@ -854,4 +854,4 @@
+       <summary>Handles which page to open in ArcMenu Settings</summary>
+     </key>
+   </schema>
+-</schemalist>
+\ No newline at end of file
++</schemalist>
