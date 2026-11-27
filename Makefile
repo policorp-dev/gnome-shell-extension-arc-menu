@@ -1,16 +1,29 @@
-# Basic Makefile
+.PHONY: all clean extension potfile install prefs enable disable reset info show updatepo zip-file
 
+GETTEXT_DOMAIN = arcmenu
+NAME = ArcMenu
+RESOURCES_PATH = /org/gnome/shell/extensions/arcmenu
+SETTINGS_SCHEMA = org.gnome.shell.extensions.arcmenu
 UUID = arcmenu@arcmenu.com
-BASE_MODULES = COPYING extension.js keybinder.js metadata.json README.md RELEASENOTES stylesheet.css theming.js
-EXTRA_MODULES = appMenu.js arcmenuManager.js constants.js iconGrid.js menuButton.js menuController.js \
-		menuWidgets.js placeDisplay.js prefs.js prefsWidgets.js recentFilesManager.js search.js \
-		standaloneRunner.js updateNotifier.js utils.js
 
-TOLOCALIZE = $(EXTRA_MODULES) menulayouts/* settings/*
+# Files and directories to build into extension.
+# src/* flattens the src directory to root.
+PACKAGE_FILES = \
+	LICENSE \
+	metadata.json \
+	README.md \
+	RELEASENOTES.md \
+	src/*
 
-EXTRA_DIRECTORIES = icons menulayouts searchProviders settings
+# Directories to scan for .js and .ui files.
+# `make potfile` uses xgettext to extract strings to build the .pot template.
+I18N_DIRS = src/
 
-MSGSRC = $(wildcard po/*.po)
+# If VERSION is provided via CLI, suffix ZIP_NAME with _$(VERSION).
+# Otherwise, inject git commit SHA (if available) into metadata.json.
+COMMIT = $(if $(VERSION),,$(shell git rev-parse HEAD))
+ZIP_NAME = $(UUID)$(if $(VERSION),_$(VERSION),)
+
 ifeq ($(strip $(DESTDIR)),)
 	INSTALLTYPE = local
 	INSTALLBASE = $(HOME)/.local/share/gnome-shell/extensions
@@ -19,83 +32,136 @@ else
 	SHARE_PREFIX = $(DESTDIR)/usr/share
 	INSTALLBASE = $(SHARE_PREFIX)/gnome-shell/extensions
 endif
-INSTALLNAME = arcmenu@arcmenu.com
 
-# The command line passed variable VERSION is used to set the version string
-# in the metadata and in the generated zip-file. If no VERSION is passed, the
-# version is pulled from the latest git tag and the current commit SHA1 is 
-# added to the metadata
-ifdef VERSION
-	FILESUFFIX = _v$(VERSION)
-else
-	COMMIT = $(shell git rev-parse HEAD)
-	VERSION = 
-	FILESUFFIX =
-endif
+define CLEAN_UP
+@echo 'Cleaning up...'
+@-rm -fR _build
+@-rm -fR _po
+@-rm -f ./schemas/gschemas.compiled
+@-rm -f ./data/resources.gresource
+@-rm -f ./po/*.po~
+@-rm -f ./po/*.mo
+@echo "Done."
+endef
 
 all: extension
 
 clean:
-	rm -f ./schemas/gschemas.compiled
+	$(CLEAN_UP)
 
-extension: ./schemas/gschemas.compiled $(MSGSRC:.po=.mo)
+extension: _compile-resources _compile-schemas _compile-translations
 
-./schemas/gschemas.compiled: ./schemas/org.gnome.shell.extensions.arcmenu.gschema.xml
-	glib-compile-schemas ./schemas/
+_compile-resources:
+	@mkdir -p data/
+	@if find data/ -mindepth 2 -type f -name "*.svg" | grep -q .; then \
+		echo "Creating resources.gresource.xml..."; \
+		FILES=$$(find data/ -mindepth 2 -type f -name "*.svg" \
+		          -printf '    <file compressed="true" preprocess="xml-stripblanks">%P</file>\n' | \
+		          sort -V); \
+		printf "<?xml version='1.0' encoding='UTF-8'?>\n<gresources>\n  <gresource prefix='$(RESOURCES_PATH)'>\n$$FILES\n  </gresource>\n</gresources>" \
+			> data/resources.gresource.xml; \
+		echo "Done."; \
+		command -v glib-compile-resources >/dev/null 2>&1 || { echo "Error: glib-compile-resources not found. Install 'glib2-devel' or 'libglib2.0-dev'."; exit 1; }; \
+		echo "Compiling resources.gresource.xml..."; \
+		glib-compile-resources --sourcedir=data data/resources.gresource.xml; \
+		echo "Done."; \
+	else \
+		echo "No resources found in data/. Skipping compile-resources..."; \
+	fi
 
-potfile: ./po/arcmenu.pot
+_compile-schemas: ./schemas/$(SETTINGS_SCHEMA).gschema.xml
+	@command -v glib-compile-schemas >/dev/null 2>&1 || { echo "Error: glib-compile-schemas not found. Install 'glib2-devel' or 'libglib2.0-dev'."; exit 1; }
+	@echo "Compiling $(SETTINGS_SCHEMA).gschema.xml..."
+	@glib-compile-schemas --strict ./schemas/ || { echo "Error: glib-compile-schemas failed!."; exit 1; }
+	@echo "Done."
 
-mergepo: potfile
-	for l in $(MSGSRC); do \
-		msgmerge -U $$l ./po/arcmenu.pot; \
+# Prep .po files for compilation into .mo files.
+# Omits untranslated messages, fuzzy messages (except the header entry), and obsolete messages from the output.
+_buildpo:
+	@command -v msgmerge >/dev/null 2>&1 || { echo "Error: msgmerge not found. Install 'gettext' package."; exit 1; }
+	@-rm -fR ./_po
+	@mkdir -p _po
+	@echo "Updating po files..."
+	@for PO_FILE in po/*.po; do \
+		LANG=$$(basename "$$PO_FILE" .po); \
+		msgmerge --for-msgfmt --no-location -q $$PO_FILE ./po/$(GETTEXT_DOMAIN).pot > _po/$$LANG.po; \
 	done;
+	@echo "Done."
 
-./po/arcmenu.pot: $(TOLOCALIZE)
-	mkdir -p po
-	xgettext -k_ -kN_ --from-code utf-8 -o po/arcmenu.pot --package-name "ArcMenu" $(TOLOCALIZE)
+_compile-translations: _buildpo
+	@command -v msgfmt >/dev/null 2>&1 || { echo "Error: msgfmt not found. Install 'gettext' package."; exit 1; }
+	@echo "Compiling translations..."
+	@for PO_FILE in _po/*.po; do \
+		LANG=$$(basename "$$PO_FILE" .po); \
+		msgfmt -c "$$PO_FILE" -o "po/$$LANG.mo"; \
+	done;
+	@echo "Done."
 
-./po/%.mo: ./po/%.po
-	msgfmt -c $< -o $@
+potfile:
+	@command -v xgettext >/dev/null 2>&1 || { echo "Error: xgettext not found. Install 'gettext' package."; exit 1; }
+	@echo "Creating $(GETTEXT_DOMAIN).pot file..."
+	@mkdir -p po
+	@find $(I18N_DIRS) \( -name '*.js' -o -name '*.ui' \) | xargs \
+	xgettext \
+		--from-code=UTF-8 \
+		--output=po/$(GETTEXT_DOMAIN).pot \
+		--sort-by-file \
+		--add-comments=TRANSLATORS \
+		--package-name "$(NAME)"
+	@echo "Done."
 
-install: install-local
+updatepo: potfile
+	@command -v msgmerge >/dev/null 2>&1 || { echo "Error: msgmerge not found. Install 'gettext' package."; exit 1; }
+	@echo "Updating po files..."
+	@for PO_FILE in po/*.po; do \
+		msgmerge -NU $$PO_FILE ./po/$(GETTEXT_DOMAIN).pot; \
+	done;
+	@echo "Done."
+	$(CLEAN_UP)
 
-install-local: _build
-	rm -rf $(INSTALLBASE)/$(INSTALLNAME)
-	mkdir -p $(INSTALLBASE)/$(INSTALLNAME)
-	cp -r ./_build/* $(INSTALLBASE)/$(INSTALLNAME)/
-ifeq ($(INSTALLTYPE),system)
-	# system-wide settings and locale files
-	rm -r $(INSTALLBASE)/$(INSTALLNAME)/schemas $(INSTALLBASE)/$(INSTALLNAME)/locale
-	mkdir -p $(SHARE_PREFIX)/glib-2.0/schemas $(SHARE_PREFIX)/locale
-	cp -r ./schemas/*gschema.* $(SHARE_PREFIX)/glib-2.0/schemas
-	cp -r ./_build/locale/* $(SHARE_PREFIX)/locale
-endif
-	-rm -fR _build
-	echo done
+install: _build
+	@echo "Installing to $(INSTALLBASE)..."
+	@rm -rf $(INSTALLBASE)/$(UUID)
+	@mkdir -p $(INSTALLBASE)/$(UUID)
+	@cp -r ./_build/* $(INSTALLBASE)/$(UUID)/
+	@if [ "$(INSTALLTYPE)" = "system" ]; then \
+		rm -r $(INSTALLBASE)/$(UUID)/schemas $(INSTALLBASE)/$(UUID)/locale; \
+		mkdir -p $(SHARE_PREFIX)/glib-2.0/schemas $(SHARE_PREFIX)/locale; \
+		cp -r ./schemas/*gschema.* $(SHARE_PREFIX)/glib-2.0/schemas; \
+		cp -r ./_build/locale/* $(SHARE_PREFIX)/locale; \
+	fi
+	@echo "Done."
+	$(CLEAN_UP)
+
+prefs enable disable reset info show:
+	gnome-extensions $@ $(UUID)
 
 zip-file: _build
-	cd _build ; \
-	zip -qr "$(UUID)$(FILESUFFIX).zip" .
-	mv _build/$(UUID)$(FILESUFFIX).zip ./
-	-rm -fR _build
+	@echo "Bundling zip file..."
+	@cd _build; \
+	zip -qr "$(ZIP_NAME).zip" . -x "schemas/gschemas.compiled"
+	@mv _build/$(ZIP_NAME).zip ./
+	@echo "Done."
+	$(CLEAN_UP)
 
 _build: all
-	-rm -fR ./_build
-	mkdir -p _build
-	cp $(BASE_MODULES) $(EXTRA_MODULES) _build
-	cp -r $(EXTRA_DIRECTORIES) _build
-	mkdir -p _build/schemas
-	cp schemas/*.xml _build/schemas/
-	cp schemas/gschemas.compiled _build/schemas/
-	mkdir -p _build/locale
-	for l in $(MSGSRC:.po=.mo) ; do \
-		lf=_build/locale/`basename $$l .mo`; \
+	@echo "Building extension..."
+	@-rm -fR ./_build
+	@mkdir -p _build
+	@cp -r $(PACKAGE_FILES) _build
+	@mkdir -p _build/schemas
+	@cp schemas/*.xml _build/schemas/
+	@cp schemas/gschemas.compiled _build/schemas/
+	@mkdir -p _build/data
+	@cp data/resources.gresource _build/data/resources.gresource
+	@mkdir -p _build/locale
+	@for MO_FILE in po/*.mo; do \
+		lf=_build/locale/`basename $$MO_FILE .mo`; \
 		mkdir -p $$lf; \
 		mkdir -p $$lf/LC_MESSAGES; \
-		cp $$l $$lf/LC_MESSAGES/arcmenu.mo; \
+		cp $$MO_FILE $$lf/LC_MESSAGES/$(GETTEXT_DOMAIN).mo; \
 	done;
-ifneq ($(COMMIT),)
-	sed -i '/"version": .*,/a "commit": "$(COMMIT)",'  _build/metadata.json;
-else ifneq ($(VERSION),)
-	sed -i 's/"version": .*,/"version": $(VERSION),/'  _build/metadata.json;
-endif
+	@if [ -n "$(COMMIT)" ]; then \
+		sed -i '/"version": .*,/a \  "commit": "$(COMMIT)",' _build/metadata.json; \
+	fi
+	@echo "Done."

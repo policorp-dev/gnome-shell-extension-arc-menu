@@ -1,26 +1,26 @@
-Index: gnome-shell-extension-arc-menu/schemas/org.gnome.shell.extensions.arcmenu.gschema.xml
+Index: build3/schemas/org.gnome.shell.extensions.arcmenu.gschema.xml
 ===================================================================
---- gnome-shell-extension-arc-menu.orig/schemas/org.gnome.shell.extensions.arcmenu.gschema.xml
-+++ gnome-shell-extension-arc-menu/schemas/org.gnome.shell.extensions.arcmenu.gschema.xml
-@@ -134,7 +134,7 @@
+--- build3.orig/schemas/org.gnome.shell.extensions.arcmenu.gschema.xml
++++ build3/schemas/org.gnome.shell.extensions.arcmenu.gschema.xml
+@@ -112,7 +112,7 @@
        <summary>Menu position alignment</summary>
      </key>
-     <key name="menu-layout" enum="org.gnome.shell.extensions.arcmenu.menulayout">
--      <default>'Default'</default>
-+      <default>'Enterprise'</default>
-       <summary>menu layout</summary>
-     </key>
-     <key type="b" name="override-menu-theme">
-@@ -276,7 +276,7 @@
+     <key type='s' name="menu-layout">
+-      <default>'arcmenu'</default>
++      <default>'enterprise'</default>
+       <summary>Menu layout</summary>
+       <choices>
+         <choice value='11'/>
+@@ -283,7 +283,7 @@
        <summary>Enable Clocks Widget Unity layout</summary>
      </key>
-     <key enum="org.gnome.shell.extensions.arcmenu.category-icon-type" name="category-icon-type">
+     <key enum="org.gnome.shell.extensions.arcmenu.menu-item-icon-style" name="icon-style-categories">
 -      <default>'Symbolic'</default>
 +      <default>'Full_Color'</default>
-       <summary>Category icon type. Full_Color or Symbolic</summary>
+       <summary>Categories icon style. Full_Color or Symbolic</summary>
      </key>
-     <key enum="org.gnome.shell.extensions.arcmenu.category-icon-type" name="shortcut-icon-type">
-@@ -320,7 +320,7 @@
+     <key enum="org.gnome.shell.extensions.arcmenu.menu-item-icon-style" name="icon-style-shortcuts">
+@@ -348,7 +348,7 @@
        <summary>Show hidden recent files</summary>
      </key>
      <key type="b" name="activate-on-hover">
@@ -28,4 +28,11 @@ Index: gnome-shell-extension-arc-menu/schemas/org.gnome.shell.extensions.arcmenu
 +      <default>true</default>
        <summary>Activate Categories on Hover</summary>
      </key>
-     <key type="b" name="disable-recently-installed-apps">
+     <key type="b" name="show-recently-installed-apps">
+@@ -854,4 +854,4 @@
+       <summary>Handles which page to open in ArcMenu Settings</summary>
+     </key>
+   </schema>
+-</schemalist>
+\ No newline at end of file
++</schemalist>

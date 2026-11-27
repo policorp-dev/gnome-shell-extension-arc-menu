@@ -5,13 +5,13 @@
 # Igor Serwin <serwinigor@gmail.com>, 2017.
 # Alex <rylatgl@gmail.com>, 2019.
 # Maciej Karpiński <kontakt@karpinski.tech>, 2022.
-# Adam Lewicki <a.lewicki95@gmail.com>, 2025.
+# Adam Lewicki <a.lewicki95@gmail.com>, 2025~2026.
 msgid ""
 msgstr ""
 "Project-Id-Version: Arc Menu\n"
 "Report-Msgid-Bugs-To: \n"
-"POT-Creation-Date: 2025-02-27 08:58-0500\n"
-"PO-Revision-Date: 2025-03-08 16:00+0100\n"
+"POT-Creation-Date: 2026-06-20 09:52-0400\n"
+"PO-Revision-Date: 2026-06-27 07:56+0200\n"
 "Last-Translator: Adam Lewicki <a.lewicki95@gmail.com>\n"
 "Language-Team: \n"
 "Language: pl\n"
@@ -20,1721 +20,1881 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=3; plural=(n==1 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 "
 "|| n%100>14) ? 1 : 2);\n"
-"X-Generator: Poedit 3.4.4\n"
+"X-Generator: Poedit 3.9\n"
 
-#: appMenu.js:60 appMenu.js:284
+#: src/appMenu.js:62 src/appMenu.js:279
 msgid "Pin to ArcMenu"
 msgstr "Przypnij do menu"
 
-#: appMenu.js:89 appMenu.js:239
+#: src/appMenu.js:86 src/appMenu.js:233
 msgid "Create Desktop Shortcut"
 msgstr "Utwórz skrót na pulpicie"
 
-#: appMenu.js:238
+#: src/appMenu.js:232
 msgid "Delete Desktop Shortcut"
 msgstr "Usuń skrót z pulpitu"
 
-#: appMenu.js:247 appMenu.js:284
+#: src/appMenu.js:242 src/appMenu.js:279
 msgid "Unpin from ArcMenu"
 msgstr "Odepnij z menu"
 
-#: appMenu.js:323
+#: src/appMenu.js:318
 msgid "Open Folder Location"
 msgstr "Otwórz lokalizację katalogu"
 
-#: constants.js:86
+#: src/constants.js:83
 msgid "Favorites"
 msgstr "Ulubione"
 
-#: constants.js:87 menulayouts/runner.js:130 menulayouts/windows.js:337
-#: settings/Menu/LayoutTweaksPage.js:824
+#: src/constants.js:84 src/menulayouts/runner.js:187
+#: src/menulayouts/windows.js:341
+#: src/settings/menuSettings/layoutTweaksPage.js:273
+#: src/settings/menuSettings/layoutTweaksPage.js:575
+#: src/settings/menuSettings/layoutTweaksPage.js:845
 msgid "Frequent Apps"
 msgstr "Często używane"
 
-#: constants.js:88 menuWidgets.js:1158 menulayouts/az.js:63
-#: menulayouts/az.js:72 menulayouts/eleven.js:55 menulayouts/eleven.js:64
-#: menulayouts/redmond.js:74 menulayouts/redmond.js:77
-#: menulayouts/redmond.js:81 menulayouts/sleek.js:74 menulayouts/sleek.js:77
+#: src/constants.js:85 src/menuWidgets.js:1283 src/menulayouts/az.js:68
+#: src/menulayouts/az.js:77 src/menulayouts/eleven.js:55
+#: src/menulayouts/eleven.js:64 src/menulayouts/redmond.js:78
+#: src/menulayouts/redmond.js:81 src/menulayouts/redmond.js:85
+#: src/menulayouts/sleek.js:71 src/menulayouts/sleek.js:74
 msgid "All Apps"
 msgstr "Wszystkie programy"
 
-#: constants.js:89 menulayouts/insider.js:281
-#: settings/Menu/LayoutTweaksPage.js:710 settings/Menu/LayoutTweaksPage.js:822
-#: settings/MenuPage.js:101
+#: src/constants.js:86 src/menulayouts/insider.js:289
+#: src/menulayouts/runner.js:174 src/settings/menuPage.js:104
+#: src/settings/menuSettings/layoutTweaksPage.js:272
+#: src/settings/menuSettings/layoutTweaksPage.js:574
+#: src/settings/menuSettings/layoutTweaksPage.js:733
+#: src/settings/menuSettings/layoutTweaksPage.js:843
 msgid "Pinned Apps"
 msgstr "Przypięte programy"
 
-#: constants.js:90 menulayouts/raven.js:296 menulayouts/unity.js:371
-#: searchProviders/recentFiles.js:29 searchProviders/recentFiles.js:30
+#: src/constants.js:87 src/menulayouts/raven.js:296
+#: src/menulayouts/unity.js:364 src/searchProviders/recentFiles.js:29
+#: src/searchProviders/recentFiles.js:30
 msgid "Recent Files"
 msgstr "Ostatnie pliki"
 
-#: constants.js:259 menuButton.js:790 settings/Menu/ListPinnedPage.js:388
+#: src/constants.js:238 src/menuButton.js:849
+#: src/settings/menuSettings/listPinnedPage.js:396
 msgid "Log Out..."
-msgstr "Wyloguj się"
+msgstr "Wyloguj się..."
 
-#: constants.js:260 menuButton.js:789 settings/Menu/ListPinnedPage.js:387
+#: src/constants.js:239 src/menuButton.js:848
+#: src/settings/menuSettings/listPinnedPage.js:395
 msgid "Lock"
-msgstr "Zablokuj ekran"
+msgstr "Zablokuj"
 
-#: constants.js:261 menuButton.js:784 settings/Menu/ListPinnedPage.js:390
+#: src/constants.js:240 src/menuButton.js:843
+#: src/settings/menuSettings/listPinnedPage.js:398
 msgid "Restart..."
-msgstr "Uruchom ponownie"
+msgstr "Uruchom ponownie..."
 
-#: constants.js:262 menuButton.js:785 settings/Menu/ListPinnedPage.js:389
+#: src/constants.js:241 src/menuButton.js:844
+#: src/settings/menuSettings/listPinnedPage.js:397
 msgid "Power Off..."
-msgstr "Wyłącz"
+msgstr "Wyłącz..."
 
-#: constants.js:263 menuButton.js:781 settings/Menu/ListPinnedPage.js:391
+#: src/constants.js:242 src/menuButton.js:840
+#: src/settings/menuSettings/listPinnedPage.js:399
 msgid "Suspend"
 msgstr "Wstrzymaj"
 
-#: constants.js:264 settings/Menu/ListPinnedPage.js:392
+#: src/constants.js:243 src/settings/menuSettings/listPinnedPage.js:400
 msgid "Hybrid Sleep"
 msgstr "Hybrydowe uśpienie"
 
-#: constants.js:265 settings/Menu/ListPinnedPage.js:394
+#: src/constants.js:244 src/settings/menuSettings/listPinnedPage.js:402
 msgid "Hibernate"
 msgstr "Hibernacja"
 
-#: constants.js:266 menuButton.js:791 settings/Menu/ListPinnedPage.js:395
+#: src/constants.js:245 src/menuButton.js:850
+#: src/settings/menuSettings/listPinnedPage.js:403
 msgid "Switch User"
 msgstr "Przełącz użytkownika"
 
-#: constants.js:411 settings/AboutPage.js:21 settings/DonatePage.js:17
-#: settings/GeneralPage.js:519 settings/MenuButtonPage.js:211
-msgid "ArcMenu"
-msgstr "Menu aplikacji"
-
-#: constants.js:416
-msgid "Brisk"
-msgstr "Brisk"
-
-#: constants.js:421
-msgid "Whisker"
-msgstr "Whisker"
-
-#: constants.js:426
-msgid "GNOME Menu"
-msgstr "GNOME Menu"
-
-#: constants.js:431
-msgid "Mint"
-msgstr "Mint"
-
-#: constants.js:436
-msgid "Budgie"
-msgstr "Budgie"
-
-#: constants.js:444
-msgid "Unity"
-msgstr "Unity"
-
-#: constants.js:449
-msgid "Plasma"
-msgstr "Plasma"
-
-#: constants.js:454
-msgid "tognee"
-msgstr "Tognee"
-
-#: constants.js:459
-msgid "Insider"
-msgstr "Insider"
-
-#: constants.js:464
-msgid "Redmond"
-msgstr "Redmond"
-
-#: constants.js:469
-msgid "Windows"
-msgstr "Windows 10"
-
-#: constants.js:474
-msgid "11"
-msgstr "Windows 11"
-
-#: constants.js:479
-msgid "a.z."
-msgstr "a.z."
-
-#: constants.js:484
-msgid "Enterprise"
-msgstr "Enterprise"
-
-#: constants.js:489
-msgid "Pop"
-msgstr "Pop"
-
-#: constants.js:494
-msgid "Sleek"
-msgstr "Sleek"
-
-#: constants.js:502
-msgid "Elementary"
-msgstr "Elementary"
-
-#: constants.js:507
-msgid "Chromebook"
-msgstr "Chromebook"
-
-#: constants.js:515
-msgid "Runner"
-msgstr "Runner"
-
-#: constants.js:520
-msgid "GNOME Overview"
-msgstr "Przegląd GNOME"
-
-#: constants.js:528
-msgid "Raven"
-msgstr "Raven"
-
-#: constants.js:536
+#: src/constants.js:249
 msgid "Traditional"
 msgstr "Tradycyjny"
 
-#: constants.js:541
+#: src/constants.js:250
 msgid "Modern"
 msgstr "Nowoczesny"
 
-#: constants.js:546
+#: src/constants.js:251
 msgid "Touch"
 msgstr "Dotykowy"
 
-# Lepsze tłumaczenie by się przydało
-# Can't find Polish translation that can be good
-#: constants.js:551
+#: src/constants.js:252
 msgid "Launcher"
 msgstr "Aktywator"
 
-#: constants.js:556
+#: src/constants.js:253
 msgid "Alternative"
 msgstr "Alternatywny"
 
-#: constants.js:563
+#: src/constants.js:257 src/settings/aboutPage.js:33
+#: src/settings/donatePage.js:17 src/settings/generalPage.js:644
+#: src/settings/menuButtonPage.js:212
+msgid "ArcMenu"
+msgstr "Menu"
+
+#: src/constants.js:258
+msgid "Brisk"
+msgstr "Brisk"
+
+#: src/constants.js:259
+msgid "Budgie"
+msgstr "Budgie"
+
+#: src/constants.js:260
+msgid "GNOME Menu"
+msgstr "GNOME Menu"
+
+#: src/constants.js:261
+msgid "Mint"
+msgstr "Mint"
+
+#: src/constants.js:262
+msgid "Whisker"
+msgstr "Whisker"
+
+#: src/constants.js:263
+msgid "11"
+msgstr "11"
+
+#: src/constants.js:264
+msgid "a.z."
+msgstr "a.z."
+
+#: src/constants.js:265
+msgid "Enterprise"
+msgstr "Enterprise"
+
+#: src/constants.js:266
+msgid "Insider"
+msgstr "Insider"
+
+#: src/constants.js:267
+msgid "Plasma"
+msgstr "Plasma"
+
+#: src/constants.js:268
+msgid "Pop"
+msgstr "Pop"
+
+#: src/constants.js:269
+msgid "Redmond"
+msgstr "Redmond"
+
+#: src/constants.js:270
+msgid "Sleek"
+msgstr "Sleek"
+
+#: src/constants.js:271
+msgid "tognee"
+msgstr "tognee"
+
+#: src/constants.js:272
+msgid "Unity"
+msgstr "Unity"
+
+#: src/constants.js:273
+msgid "Windows"
+msgstr "Windows"
+
+#: src/constants.js:274
+msgid "Zest"
+msgstr "Zest"
+
+#: src/constants.js:275
+msgid "Chromebook"
+msgstr "Chromebook"
+
+#: src/constants.js:276
+msgid "Elementary"
+msgstr "Elementary"
+
+#: src/constants.js:277
+msgid "GNOME Overview"
+msgstr "Przegląd GNOME"
+
+#: src/constants.js:278 src/settings/generalPage.js:234
+msgid "Runner"
+msgstr "Runner"
+
+#: src/constants.js:279
+msgid "Raven"
+msgstr "Raven"
+
+#: src/constants.js:284
 msgid "Settings"
 msgstr "Ustawienia"
 
-#: constants.js:563
+#: src/constants.js:284
 msgid "Software"
 msgstr "Oprogramowanie"
 
-#: constants.js:563
+#: src/constants.js:284
 msgid "Terminal"
 msgstr "Konsola"
 
-#: constants.js:563
+#: src/constants.js:284
 msgid "Tweaks"
 msgstr "Dostrajanie"
 
-#: constants.js:564 menuButton.js:734 menuWidgets.js:521
-#: settings/Menu/ListPinnedPage.js:355 settings/Menu/ListPinnedPage.js:377
+#: src/constants.js:285 src/menuButton.js:793 src/menuWidgets.js:593
+#: src/settings/menuSettings/listPinnedPage.js:363
+#: src/settings/menuSettings/listPinnedPage.js:385
 msgid "Activities Overview"
 msgstr "Przegląd aktywności"
 
-#: constants.js:564 menuButton.js:720 settings/Menu/ListPinnedPage.js:341
-#: settings/Menu/ListPinnedPage.js:352 settings/Menu/ListPinnedPage.js:364
+#: src/constants.js:285 src/menuButton.js:779
+#: src/settings/menuSettings/listPinnedPage.js:349
+#: src/settings/menuSettings/listPinnedPage.js:360
+#: src/settings/menuSettings/listPinnedPage.js:372
 msgid "ArcMenu Settings"
 msgstr "Ustawienia menu"
 
-#: constants.js:564
+#: src/constants.js:285
 msgid "Files"
 msgstr "Pliki"
 
-#: menuButton.js:38 menulayouts/plasma.js:127 menulayouts/plasma.js:576
+#: src/menuButton.js:38 src/menulayouts/plasma.js:125
+#: src/menulayouts/plasma.js:573
 msgid "Apps"
 msgstr "Programy"
 
-#: menuButton.js:765 settings/Menu/ListPinnedPage.js:380
+#: src/menuButton.js:228
+msgid "Loading Menu Layout..."
+msgstr "Ładowanie układu menu..."
+
+#: src/menuButton.js:824 src/settings/menuSettings/listPinnedPage.js:388
 msgid "Show Desktop"
 msgstr "Pokaż pulpit"
 
-#: menuButton.js:779 menuWidgets.js:837 menuWidgets.js:854
-msgid "Power Off / Log Out"
-msgstr "Wyłącz komputer / Wyloguj"
+#: src/menuButton.js:838 src/menuWidgets.js:894 src/menuWidgets.js:911
+msgid "Power Off"
+msgstr "Wyłącz"
 
-#: menuButton.js:820
+#: src/menuButton.js:879
 msgid "Dash to Panel Settings"
 msgstr "Ustawienia panelu"
 
-#: menuButton.js:824
+#: src/menuButton.js:883
 msgid "App Icons Taskbar Settings"
 msgstr "Ustawienia ikon paska zadań"
 
-#: menuWidgets.js:891 menulayouts/plasma.js:327
+#: src/menuWidgets.js:972 src/menulayouts/plasma.js:325
 msgid "Session"
 msgstr "Sesja"
 
-#: menuWidgets.js:895 menulayouts/plasma.js:331
+#: src/menuWidgets.js:976 src/menulayouts/plasma.js:329
+#: src/settings/iconChooserDialog.js:192
 msgid "System"
 msgstr "System"
 
-#: menuWidgets.js:1088 menuWidgets.js:1109 menulayouts/az.js:64
-#: menulayouts/eleven.js:56 menulayouts/redmond.js:75 menulayouts/redmond.js:80
-#: menulayouts/sleek.js:75
+#: src/menuWidgets.js:1206 src/menuWidgets.js:1227 src/menulayouts/az.js:69
+#: src/menulayouts/eleven.js:56 src/menulayouts/redmond.js:79
+#: src/menulayouts/redmond.js:84 src/menulayouts/sleek.js:72
 msgid "Back"
 msgstr "Wstecz"
 
-#: menuWidgets.js:2374 menulayouts/pop.js:355
+#: src/menuWidgets.js:2554 src/menulayouts/pop.js:363
 msgid "Unnamed Folder"
 msgstr "Nienazwany katalog"
 
-#: menuWidgets.js:2474 menulayouts/pop.js:1185
+#: src/menuWidgets.js:2653 src/menulayouts/pop.js:1089
 msgid "New"
 msgstr "Nowy"
 
-#: menuWidgets.js:3039 menulayouts/az.js:71 menulayouts/eleven.js:63
-#: menulayouts/insider.js:185 menulayouts/plasma.js:122 menulayouts/raven.js:62
-#: menulayouts/raven.js:233 menulayouts/raven.js:274 menulayouts/redmond.js:76
-#: menulayouts/redmond.js:79 menulayouts/redmond.js:82 menulayouts/sleek.js:76
-#: menulayouts/unity.js:42 menulayouts/unity.js:279 menulayouts/unity.js:349
-#: menulayouts/windows.js:415
+#: src/menuWidgets.js:3257 src/menulayouts/az.js:76 src/menulayouts/az.js:230
+#: src/menulayouts/eleven.js:63 src/menulayouts/insider.js:187
+#: src/menulayouts/plasma.js:120 src/menulayouts/raven.js:62
+#: src/menulayouts/raven.js:233 src/menulayouts/raven.js:274
+#: src/menulayouts/redmond.js:80 src/menulayouts/redmond.js:83
+#: src/menulayouts/redmond.js:86 src/menulayouts/sleek.js:73
+#: src/menulayouts/unity.js:39 src/menulayouts/unity.js:272
+#: src/menulayouts/unity.js:342 src/menulayouts/windows.js:419
 msgid "Pinned"
 msgstr "Przypięte"
 
-#: menuWidgets.js:3209
+#: src/menuWidgets.js:3427
 msgid "Unmount Drive"
 msgstr "Odmontuj dysk"
 
-#: menuWidgets.js:3211
+#: src/menuWidgets.js:3429
 msgid "Eject Drive"
 msgstr "Wysuń dysk"
 
-#: menuWidgets.js:3255
+#: src/menuWidgets.js:3505
 msgid "Remove from Recent"
 msgstr "Usuń z ostatnich"
 
-#: menuWidgets.js:3338
+#: src/menuWidgets.js:3585
 msgid "Search…"
-msgstr "Wyszukaj"
+msgstr "Wyszukaj…"
 
-#: menulayouts/baseMenuLayout.js:489
-msgid "More Recent Files..."
-msgstr "Więcej ostatnich plików"
-
-#: menulayouts/eleven.js:71
+#: src/menulayouts/az.js:233 src/menulayouts/eleven.js:71
 msgid "Frequent"
 msgstr "Często używane"
 
-#: menulayouts/plasma.js:131 placeDisplay.js:133 placeDisplay.js:156
-#: settings/Menu/ListPinnedPage.js:411
+#: src/menulayouts/baseMenuLayout.js:507
+msgid "More Recent Files..."
+msgstr "Więcej ostatnich plików..."
+
+#: src/menulayouts/plasma.js:129 src/placeDisplay.js:133
+#: src/placeDisplay.js:156 src/settings/menuSettings/listPinnedPage.js:419
 msgid "Computer"
 msgstr "Komputer"
 
-#: menulayouts/plasma.js:135
+#: src/menulayouts/plasma.js:133
 msgid "Leave"
 msgstr "Opuść"
 
-#: menulayouts/plasma.js:275 menulayouts/windows.js:272
-#: settings/MenuPage.js:123
+#: src/menulayouts/plasma.js:273 src/menulayouts/windows.js:276
+#: src/settings/menuPage.js:126
 msgid "Application Shortcuts"
 msgstr "Skróty programów"
 
-#: menulayouts/plasma.js:280 menulayouts/windows.js:276
+#: src/menulayouts/plasma.js:278 src/menulayouts/windows.js:280
 msgid "Places"
 msgstr "Miejsca"
 
-#: menulayouts/plasma.js:295 menulayouts/windows.js:208
-#: settings/Menu/LayoutTweaksPage.js:757 settings/Menu/LayoutTweaksPage.js:885
+#: src/menulayouts/plasma.js:293 src/menulayouts/windows.js:209
+#: src/settings/menuSettings/layoutTweaksPage.js:779
+#: src/settings/menuSettings/layoutTweaksPage.js:932
 msgid "Bookmarks"
 msgstr "Ulubione"
 
-#: menulayouts/plasma.js:297 menulayouts/windows.js:210
+#: src/menulayouts/plasma.js:295 src/menulayouts/windows.js:211
 msgid "Devices"
 msgstr "Urządzenia"
 
-#: menulayouts/plasma.js:299 menulayouts/windows.js:212
-#: settings/Menu/ListPinnedPage.js:412
+#: src/menulayouts/plasma.js:297 src/menulayouts/windows.js:213
+#: src/settings/menuSettings/listPinnedPage.js:420
 msgid "Network"
 msgstr "Sieć"
 
-#: menulayouts/pop.js:258 menulayouts/pop.js:461 menulayouts/pop.js:474
+#: src/menulayouts/pop.js:259 src/menulayouts/pop.js:762
 msgid "Library Home"
 msgstr "Katalog domowy"
 
-#: menulayouts/pop.js:724
+#: src/menulayouts/pop.js:852
 msgid "New Folder"
 msgstr "Nowy katalog"
 
-#: menulayouts/pop.js:823
+#: src/menulayouts/pop.js:940
 msgid "Rename Folder"
 msgstr "Zmień nazwę katalogu"
 
-#: menulayouts/pop.js:824
+#: src/menulayouts/pop.js:941
 msgid "Delete Folder"
 msgstr "Usuń katalog"
 
-#: menulayouts/pop.js:834
+#: src/menulayouts/pop.js:951
 #, javascript-format
 msgid "Permanently delete %s folder?"
-msgstr "Usunąć trawle katalog %s?"
+msgstr "Usunąć trwałe katalog %s?"
 
-#: menulayouts/pop.js:839
+#: src/menulayouts/pop.js:956
 msgid "No"
 msgstr "Nie"
 
-#: menulayouts/pop.js:847
+#: src/menulayouts/pop.js:964
 msgid "Yes"
 msgstr "Tak"
 
-#: menulayouts/pop.js:862
+#: src/menulayouts/pop.js:979
 #, javascript-format
 msgid "Rename %s folder"
 msgstr "Zmień nazwę katalogu %s"
 
-#: menulayouts/pop.js:896 settings/GeneralPage.js:317
-#: settings/MenuButtonPage.js:532
+#: src/menulayouts/pop.js:1013 src/prefsWidgets.js:94
+#: src/settings/aboutPage.js:404 src/settings/generalPage.js:321
+#: src/settings/iconChooserDialog.js:265
+#: src/settings/menuSettings/themingDialog.js:269
 msgid "Cancel"
 msgstr "Anuluj"
 
-#: menulayouts/pop.js:904 settings/GeneralPage.js:305
-#: settings/Menu/ListPinnedPage.js:653 settings/Menu/VisualSettings.js:372
+#: src/menulayouts/pop.js:1021 src/prefsWidgets.js:82
+#: src/settings/generalPage.js:307
+#: src/settings/menuSettings/listPinnedPage.js:580
 msgid "Apply"
 msgstr "Zastosuj"
 
-#: menulayouts/raven.js:62 menulayouts/raven.js:239 menulayouts/unity.js:42
-#: menulayouts/unity.js:283 settings/Menu/LayoutTweaksPage.js:576
-#: settings/Menu/LayoutTweaksPage.js:603 settings/Menu/LayoutTweaksPage.js:709
-#: settings/Menu/LayoutTweaksPage.js:800 settings/Menu/LayoutTweaksPage.js:825
-#: settings/Menu/LayoutTweaksPage.js:839
+#: src/menulayouts/raven.js:62 src/menulayouts/raven.js:239
+#: src/menulayouts/unity.js:39 src/menulayouts/unity.js:276
+#: src/settings/menuSettings/layoutTweaksPage.js:599
+#: src/settings/menuSettings/layoutTweaksPage.js:626
+#: src/settings/menuSettings/layoutTweaksPage.js:732
+#: src/settings/menuSettings/layoutTweaksPage.js:821
+#: src/settings/menuSettings/layoutTweaksPage.js:846
+#: src/settings/menuSettings/layoutTweaksPage.js:887
 msgid "All Programs"
 msgstr "Wszystkie programy"
 
-#: menulayouts/raven.js:280 menulayouts/unity.js:354
-#: settings/Menu/VisualSettings.js:231
+#: src/menulayouts/raven.js:280 src/menulayouts/unity.js:347
+#: src/settings/menuSettings/visualSettings.js:273
 msgid "Shortcuts"
 msgstr "Skróty"
 
-# Nie mogę znaleźć gdzie występuje ten tekst. Być może chodzi o plik .desktop w Linux Mincie bodajże jest on przetłumaczony jako "wyzwalacz"
-# Can't find where that text appears. Is this for configure .desktop files? In Linux Mint(probalby, not sure, where i saw it) "Runner" is called "wyzwalacz"
-#: menulayouts/runner.js:228
+#: src/menulayouts/runner.js:295
 msgid "Configure Runner"
 msgstr "Konfiguruj układ Runner"
 
-#: menulayouts/unity.js:419
+#: src/menulayouts/unity.js:417 src/settings/menuSettings/visualSettings.js:280
 msgid "Categories"
 msgstr "Kategorie"
 
-#: menulayouts/windows.js:434
+#: src/menulayouts/windows.js:444
 msgid "Extras"
 msgstr "Dodatkowe"
 
-#: placeDisplay.js:56
+#: src/placeDisplay.js:56
 #, javascript-format
 msgid "Failed to launch “%s”"
-msgstr "Uruchamianie “%s” się nie powiodło"
+msgstr "Uruchomienie programu '%s' się nie powiodło"
 
-#: placeDisplay.js:71
+#: src/placeDisplay.js:71
 #, javascript-format
 msgid "Failed to mount volume for “%s”"
-msgstr "Montowanie partycji “%s” się nie powiodło"
+msgstr "Montowanie partycji dla '%s' się nie powiodło"
 
-#: placeDisplay.js:119 placeDisplay.js:340
-#: settings/Menu/LayoutTweaksPage.js:575 settings/Menu/LayoutTweaksPage.js:602
-#: settings/Menu/ListPinnedPage.js:403 utils.js:234
+#: src/placeDisplay.js:119 src/placeDisplay.js:340
+#: src/settings/menuSettings/layoutTweaksPage.js:598
+#: src/settings/menuSettings/layoutTweaksPage.js:625
+#: src/settings/menuSettings/listPinnedPage.js:411 src/utils.js:287
 msgid "Home"
 msgstr "Katalog domowy"
 
-#: placeDisplay.js:223
+#: src/placeDisplay.js:223
 #, javascript-format
 msgid "Ejecting drive “%s” failed:"
-msgstr "Wysuwanie dysku “%s” się nie powiodło:"
+msgstr "Wysuwanie dysku '%s' się nie powiodło:"
 
-#: prefsWidgets.js:266
+#: src/prefsWidgets.js:352
 msgid "Modify"
 msgstr "Modyfikuj"
 
-#: prefsWidgets.js:281
+#: src/prefsWidgets.js:367
 msgid "Move Up"
 msgstr "Przenieś w górę"
 
-#: prefsWidgets.js:288
+#: src/prefsWidgets.js:374
 msgid "Move Down"
 msgstr "Przenieś w dół"
 
-#: prefsWidgets.js:295
+#: src/prefsWidgets.js:381
 msgid "Remove"
 msgstr "Usuń"
 
-#: search.js:742
-msgid "Searching..."
+#: src/search.js:484
+msgid "Try a different search"
+msgstr "Wypróbuj inne wyszukiwanie"
+
+#: src/search.js:794
+msgid "No Results Found"
+msgstr "Brak wyników"
+
+#: src/search.js:794
+msgid "Searching"
 msgstr "Wyszukiwanie"
 
-#: search.js:744
-msgid "No results."
-msgstr "Brak wyników."
-
-#: search.js:827
+#: src/search.js:881
 #, javascript-format
-msgid "+ %d more"
-msgstr "+ %d więcej"
+msgid "%d more"
+msgstr "%d więcej"
 
-#: searchProviders/openWindows.js:31
+#: src/searchProviders/openWindows.js:31
 msgid "List of open windows across all workspaces"
 msgstr "Lista otwartych okien we wszystkich obszarach roboczych"
 
-#: searchProviders/openWindows.js:32
+#: src/searchProviders/openWindows.js:32
 msgid "Open Windows"
-msgstr "Otwórz okna"
+msgstr "Otwarte okna"
 
-#: searchProviders/openWindows.js:46
+#: src/searchProviders/openWindows.js:46
 #, javascript-format
 msgid "'%s' on Workspace %d"
 msgstr "'%s' na obszarze roboczym %d"
 
-#: searchProviders/recentFiles.js:90
+#: src/searchProviders/recentFiles.js:90
 #, javascript-format
 msgid "Failed to open “%s”"
-msgstr "Otwieranie “%s” się nie powiodło"
+msgstr "Otwarcie '%s' się nie powiodło"
 
-#: settings/AboutPage.js:16 settings/Menu/ListPinnedPage.js:374
+#: src/settings/aboutPage.js:28 src/settings/menuSettings/listPinnedPage.js:382
 msgid "About"
 msgstr "O programie"
 
-#: settings/AboutPage.js:22
+#: src/settings/aboutPage.js:34
 msgid "Application Menu Extension for GNOME"
 msgstr "Rozszerzenie menu programów dla GNOME"
 
 #. TRANSLATORS: 'PROJECT_NAME' Version
-#: settings/AboutPage.js:67
+#: src/settings/aboutPage.js:79
 #, javascript-format
 msgid "%s Version"
 msgstr "Wersja %s"
 
 #. TRANSLATORS: 'PROJECT_NAME' - Release Notes
-#: settings/AboutPage.js:76
+#: src/settings/aboutPage.js:88
 #, javascript-format
 msgid "%s - Release Notes"
-msgstr "Dziennik zmian %s"
+msgstr "%s - Informacje o wydaniu"
 
-#: settings/AboutPage.js:78
+#: src/settings/aboutPage.js:90
 msgid "What's New"
 msgstr "Co nowego"
 
-#: settings/AboutPage.js:123
+#: src/settings/aboutPage.js:139
 msgid "Message Tray Update Notification"
-msgstr "Powiadomienie po aktualizacji"
+msgstr "Powiadomienie o aktualizacji w zasobniku systemowym"
 
-#: settings/AboutPage.js:124
+#: src/settings/aboutPage.js:140
 #, javascript-format
 msgid "Show a notification when %s receives an update."
-msgstr "Pokaż powiadomienie po aktualizacji %s"
+msgstr "Wyświetlanie powiadomienia, gdy %s otrzyma aktualizację."
 
-# Myślę że to nie wymaga tłumaczenia
-# I dont think this should be trasnlated
-#: settings/AboutPage.js:132
+#: src/settings/aboutPage.js:148
 msgid "Git Commit"
-msgstr "Git Commit"
+msgstr "Zatwierdzenie Git"
 
-#: settings/AboutPage.js:142
+#: src/settings/aboutPage.js:158
 msgid "GNOME Version"
 msgstr "Wersja GNOME"
 
-#: settings/AboutPage.js:151
+#: src/settings/aboutPage.js:167
 msgid "OS Name"
-msgstr "Nazwa systemu"
+msgstr "Nazwa systemu operacyjnego"
 
-#: settings/AboutPage.js:164
+#: src/settings/aboutPage.js:180
 msgid "Windowing System"
 msgstr "System okien"
 
 #. TRANSLATORS: 'PROJECT_NAME' on GitLab
-#: settings/AboutPage.js:175
+#: src/settings/aboutPage.js:191
 #, javascript-format
 msgid "%s on GitLab"
-msgstr "GitLab %s"
+msgstr "%s w serwisie GitLab"
 
-#: settings/AboutPage.js:178
+#: src/settings/aboutPage.js:194
 msgid "Report an Issue"
 msgstr "Zgłoś problem"
 
 #. TRANSLATORS: 'PROJECT_NAME' Settings
-#: settings/AboutPage.js:188
+#: src/settings/aboutPage.js:204
 #, javascript-format
 msgid "%s Settings"
 msgstr "Ustawienia %s"
 
-#: settings/AboutPage.js:191 settings/Menu/ThemingDialog.js:70
-#: settings/Menu/ThemingDialog.js:75
+#: src/settings/aboutPage.js:207 src/settings/menuSettings/themingDialog.js:70
+#: src/settings/menuSettings/themingDialog.js:75
 msgid "Load"
 msgstr "Wczytaj"
 
-#: settings/AboutPage.js:196
+#: src/settings/aboutPage.js:212
 msgid "Load Settings"
 msgstr "Wczytaj ustawienia"
 
-#: settings/AboutPage.js:222 settings/Menu/ThemingDialog.js:128
-#: settings/Menu/ThemingDialog.js:141
+#: src/settings/aboutPage.js:214 src/settings/menuSettings/themingDialog.js:77
+msgid "Open"
+msgstr "Otwórz"
+
+#: src/settings/aboutPage.js:237 src/settings/aboutPage.js:244
+#: src/settings/menuSettings/themingDialog.js:128
+#: src/settings/menuSettings/themingDialog.js:141
+#: src/settings/menuSettings/themingDialog.js:143
 msgid "Save"
 msgstr "Zapisz"
 
-#: settings/AboutPage.js:227
+#: src/settings/aboutPage.js:242
 msgid "Save Settings"
 msgstr "Zapisz ustawienia"
 
-#: settings/AboutPage.js:249 settings/AboutPage.js:250
+#: src/settings/aboutPage.js:264 src/settings/aboutPage.js:265
 msgid "Credits"
-msgstr "Autorzy"
+msgstr "Zasługi"
 
-#: settings/AboutPage.js:254
+#: src/settings/aboutPage.js:269
 msgid "Brought to you by"
-msgstr "Dostarczone przez"
+msgstr "Stworzone przez"
 
-#: settings/AboutPage.js:265
+#: src/settings/aboutPage.js:280
 msgid "History"
 msgstr "Historia"
 
-#: settings/AboutPage.js:283
+#: src/settings/aboutPage.js:298
 msgid "Contributions by"
-msgstr "Opracowane przez"
+msgstr "Wkład wnieśli"
 
-#: settings/AboutPage.js:286
+#: src/settings/aboutPage.js:301
 msgid "Contributors"
-msgstr "Programiści"
+msgstr "Współtwórcy"
 
-#: settings/AboutPage.js:288
+#: src/settings/aboutPage.js:303
 msgid "Translators"
 msgstr "Tłumacze"
 
-#: settings/AboutPage.js:292
+#: src/settings/aboutPage.js:307
 msgid "Artwork by"
-msgstr "Opracowanie graficzne"
+msgstr "Grafika"
 
-#: settings/AboutPage.js:300 settings/AboutPage.js:301
+#: src/settings/aboutPage.js:315 src/settings/aboutPage.js:316
 msgid "Legal"
-msgstr "Zastrzeżenie prawne"
+msgstr "Informacje prawne"
 
-#: settings/AboutPage.js:307
+#: src/settings/aboutPage.js:322
 msgid "This program comes with absolutely no warranty."
-msgstr "Ten program nie jest objęty żadną gwarancją."
+msgstr "Ten program jest rozpowszechniany bez żadnej gwarancji."
 
-#: settings/AboutPage.js:309
+#: src/settings/aboutPage.js:324
 msgid "GNU General Public License, version 2 or later"
-msgstr "Powszechna Licencja Publiczna GNU, wersja 2 lub nowsza"
+msgstr "Powszechna Licencja Publiczna GNU (GPL), wersja 2 lub nowsza"
 
 #. TRANSLATORS: this is the program license url; the string contains the name of the license as link text.
-#: settings/AboutPage.js:309
+#: src/settings/aboutPage.js:324
 #, javascript-format
 msgid "See the <a href=\"%s\">%s</a> for details."
-msgstr "Zobacz <a href=\"%s\">%s</a>, aby uzyskać szczegółowe informacje."
+msgstr "Szczegółowe informacje można znaleźć w licencji <a href=\"%s\">%s</a>."
 
-#: settings/DonatePage.js:12 updateNotifier.js:68
+#: src/settings/donatePage.js:12 src/updateNotifier.js:87
 msgid "Donate"
 msgstr "Darowizna"
 
-#: settings/DonatePage.js:22
+#: src/settings/donatePage.js:22
 #, javascript-format
 msgid "Help Support %s"
-msgstr "Wsparcie %s"
+msgstr "Wsparcie dla %s"
 
-#: settings/DonatePage.js:23 updateNotifier.js:59
+#: src/settings/donatePage.js:23 src/updateNotifier.js:75
 #, javascript-format
 msgid ""
 "Thank you for using %s! If you enjoy it and would like to help support its "
 "continued development, please consider making a donation."
 msgstr ""
-"Dziękujemy za korzystanie z %s! Jeśli Ci się podoba i chciałbyś wesprzeć "
-"jego dalszy rozwój, rozważ przekazanie darowizny."
+"Dziękujemy za korzystanie z %s! Jeśli program Ci się podoba i chcesz "
+"wesprzeć jego dalszy rozwój, rozważ przekazanie darowizny."
 
-#: settings/DonatePage.js:27
+#: src/settings/donatePage.js:27
 msgid "Donate via PayPal"
-msgstr "Dotacja za pomocą PayPal"
+msgstr "Darowizna przez PayPal"
 
-#: settings/DonatePage.js:30
+#: src/settings/donatePage.js:30
 msgid "Donate via Buy Me a Coffee"
-msgstr "Darowizna za pomocą Buy Me a Coffe"
+msgstr "Darowizna przez Buy Me a Coffee"
 
-#: settings/DonatePage.js:42
+#: src/settings/donatePage.js:42
 #, javascript-format
 msgid ""
 "A huge thank you to everyone who has supported %s! Your support helps keep "
 "%s going. It is truly appreciated!"
 msgstr ""
-"Wielkie podziękowania dla wszystkich, którzy wspierają %s! Wasze wsparcie "
-"pomaga nadal rozwijać %s. Naprawdę to doceniamy!"
+"Ogromne podziękowania dla wszystkich, którzy wsparli program %s! Wasze "
+"wsparcie pomaga utrzymać %s. Jest to naprawdę doceniane!"
 
-#: settings/GeneralPage.js:32
+#: src/settings/generalPage.js:33
 msgid "General"
 msgstr "Ogólne"
 
-#: settings/GeneralPage.js:39
+#: src/settings/generalPage.js:42
 msgid "Panel Display Options"
 msgstr "Opcje wyświetlania panelu"
 
-#: settings/GeneralPage.js:52
+#: src/settings/generalPage.js:55
 msgid "Show Activities Button"
-msgstr "Pokaż przycisk podglądu"
+msgstr "Wyświetlanie przycisku Podglądu"
 
-#: settings/GeneralPage.js:53
+#: src/settings/generalPage.js:56
 msgid "Dash to Panel may conflict with this setting"
-msgstr "Dash to Panel może kolidować z tym ustawieniem"
+msgstr "Rozszerzenie Dash to Panel może kolidować z tym ustawieniem"
 
-#: settings/GeneralPage.js:61 settings/GeneralPage.js:87
-#: settings/Menu/LayoutTweaksPage.js:630
+#: src/settings/generalPage.js:64 src/settings/generalPage.js:90
+#: src/settings/menuSettings/layoutTweaksPage.js:653
 msgid "Left"
 msgstr "Z lewej"
 
-#: settings/GeneralPage.js:62 settings/GeneralPage.js:88
+#: src/settings/generalPage.js:65 src/settings/generalPage.js:91
 msgid "Center"
 msgstr "Na środku"
 
-#: settings/GeneralPage.js:63 settings/GeneralPage.js:89
-#: settings/Menu/LayoutTweaksPage.js:631
+#: src/settings/generalPage.js:66 src/settings/generalPage.js:92
+#: src/settings/menuSettings/layoutTweaksPage.js:654
 msgid "Right"
 msgstr "Z prawej"
 
-#: settings/GeneralPage.js:65 settings/MenuButtonPage.js:126
+#: src/settings/generalPage.js:68 src/settings/menuButtonPage.js:124
 msgid "Position in Panel"
-msgstr "Pozycja w panelu"
+msgstr "Pozycja na panelu"
 
-#: settings/GeneralPage.js:95
+#: src/settings/generalPage.js:98
 msgid "Menu Alignment"
-msgstr "Wyrównanie"
+msgstr "Wyrównanie menu"
 
-#: settings/GeneralPage.js:114
+#: src/settings/generalPage.js:116
 msgid "Display ArcMenu on all Panels"
-msgstr "Wyświetl menu na wszystkich panelach"
+msgstr "Wyświetlanie menu na wszystkich panelach"
 
-#: settings/GeneralPage.js:115
+#: src/settings/generalPage.js:117
 msgid "Dash to Panel or App Icons Taskbar extension required"
 msgstr "Wymagane rozszerzenie Dash to Panel lub App Icons Taskbar"
 
-#: settings/GeneralPage.js:131
+#: src/settings/generalPage.js:133
 msgid "Always Prefer Top Panel"
 msgstr "Zawsze preferuj górny panel"
 
-# Przydałoby się poprawić po przetłumaczeniu rozszerzenie Dash to Panel
-# Updated Dash To Panel Polish strings, so translation was updated
-# Need update after Dash to Panel translation
-#: settings/GeneralPage.js:132
+#: src/settings/generalPage.js:134
 msgid "Useful with Dash to Panel setting 'Keep original gnome-shell top panel'"
 msgstr ""
-"Przydatne z ustawieniem Dash to Panel 'Zachowaj oryginalny górny panel "
+"Przydatne przy ustawieniu Dash to Panel 'Zachowaj oryginalny górny panel "
 "powłoki GNOME'"
 
-#: settings/GeneralPage.js:146
+#: src/settings/generalPage.js:148
 msgid "General Settings"
-msgstr "Główne ustawienia"
+msgstr "Ustawienia ogólne"
 
-#: settings/GeneralPage.js:150 settings/GeneralPage.js:337
+#: src/settings/generalPage.js:152
 msgid "ArcMenu Hotkey"
 msgstr "Skrót klawiszowy menu"
 
-# Przydałoby się lepsze tłumaczenie
-# Can't find good traslation
-#: settings/GeneralPage.js:151
+#: src/settings/generalPage.js:153
 msgid "Standalone Runner Menu"
-msgstr "Samodzielne menu układu Runner"
+msgstr "Samodzielne menu uruchamiania"
 
-#: settings/GeneralPage.js:164
+#: src/settings/generalPage.js:166
 msgid "Hide Overview on Startup"
-msgstr "Ukryj przegląd podczas uruchamiania"
+msgstr "Ukrywanie podglądu podczas uruchamiania"
 
-#: settings/GeneralPage.js:213
-msgid "Hotkey Options"
-msgstr "Opcje skrótów klawiszowych"
+#: src/settings/generalPage.js:180
+msgid "Hide Overview when ArcMenu Opens"
+msgstr "Ukrywanie podglądu podczas otwierania menu"
 
-#: settings/GeneralPage.js:226 settings/GeneralPage.js:362
-msgid "Disabled"
-msgstr "Wyłączone"
-
-#: settings/GeneralPage.js:251
-msgid "Open on Primary Monitor"
-msgstr "Otwórz na głównym monitorze"
-
-#: settings/GeneralPage.js:269
-msgid "Modify Hotkey"
-msgstr "Modyfikuj klawisz skrótu"
-
-#. TRANSLATORS: %s is replaced with a description of the keyboard shortcut, don't translate/transliterate <b>%s</b>
-#: settings/GeneralPage.js:337
-#, javascript-format
-msgid "Enter a new shortcut to change <b>%s</b>"
-msgstr "Wprowadź nowy skrót, aby zmienić <b>%s</b>"
-
-# Przydałoby się lepsze tłumaczenie
-# Can't find good traslation
-#: settings/GeneralPage.js:337
-msgid "Standalone Runner Hotkey"
-msgstr "Klawisz skrótu układu Runner"
-
-#: settings/GeneralPage.js:367
-msgid "Press Esc to cancel or Backspace to disable the keyboard shortcut."
-msgstr ""
-"Naciśnij ESC, aby anulować, lub Backspace, aby wyłączyć skrót klawiaturowy."
-
-#: settings/GeneralPage.js:418
-#, javascript-format
-msgid "Conflict with <b>%s</b> hotkey"
-msgstr "Konflikt ze skrótem klawiszowym <b>%s</b>"
-
-# Przydałoby się lepsze tłumaczenie
-# Can't find good traslation
-#: settings/GeneralPage.js:520
-msgid "Standlone Runner"
-msgstr "Samodzielny układ Runner"
-
-#: settings/Menu/FineTunePage.js:33
-msgid "Show Category Sub Menus"
-msgstr "Wyświetl podmenu kategorii"
-
-#: settings/Menu/FineTunePage.js:47
-msgid "Show Application Descriptions"
-msgstr "Pokaż opis programów"
-
-#: settings/Menu/FineTunePage.js:61
-msgid "Disable ScrollView Fade Effects"
-msgstr "Wyłącz efekty zanikania podglądu przewijania"
-
-#: settings/Menu/FineTunePage.js:75
-msgid "Disable Tooltips"
-msgstr "Wyłącz podpowiedzi"
-
-#: settings/Menu/FineTunePage.js:89
-msgid "Group Apps Alphabetically on List Views"
-msgstr "Grupuj programy alfabetycznie na liście programów"
-
-#: settings/Menu/FineTunePage.js:90 settings/Menu/FineTunePage.js:105
-msgid "For All Apps sections"
-msgstr "Dla sekcji wszystkich programów"
-
-#: settings/Menu/FineTunePage.js:104
-msgid "Group Apps Alphabetically on Grid Views"
-msgstr "Grupuj programy alfabetycznie na siatce programów"
-
-#: settings/Menu/FineTunePage.js:119
-msgid "Show Hidden Recent Files"
-msgstr "Pokaż ukryte ostatnie pliki"
-
-#: settings/Menu/FineTunePage.js:133
-msgid "Multi-Lined Labels"
-msgstr "Etykiety wielowierszowe"
-
-#: settings/Menu/FineTunePage.js:134
-msgid "Allow application labels to span multiple lines on grid style layouts"
-msgstr ""
-"Zezwalaj na rozciągane etykiet programów do wielu wierszy w układach stylu "
-"siatki"
-
-#: settings/Menu/FineTunePage.js:144
-msgid "Full Color"
-msgstr "Pełny kolor"
-
-#: settings/Menu/FineTunePage.js:145
-msgid "Symbolic"
-msgstr "Symboliczny"
-
-#: settings/Menu/FineTunePage.js:147
-msgid "Category Icon Type"
-msgstr "Typ ikon kategorii"
-
-#: settings/Menu/FineTunePage.js:148 settings/Menu/FineTunePage.js:159
-msgid "Some icon themes may not include selected icon type"
-msgstr "Niektóre motywy ikon mogą nie zawierać wybranego typu ikony"
-
-#: settings/Menu/FineTunePage.js:158
-msgid "Shortcuts Icon Type"
-msgstr "Typ ikony skrótu"
-
-#: settings/Menu/FineTunePage.js:182
-msgid "Disable New Apps Tracker"
-msgstr "Wyłącz śledzenie nowych programów"
-
-#: settings/Menu/FineTunePage.js:191
-msgid "Clear All"
-msgstr "Wyczyść wszystko"
-
-#: settings/Menu/FineTunePage.js:200
-msgid "Clear Apps Marked 'New'"
-msgstr "Wyczyść oznaczenie 'Nowy' dla programów"
-
-#: settings/Menu/LayoutTweaksPage.js:25 settings/MenuPage.js:49
-#: settings/MenuPage.js:91
+#: src/settings/generalPage.js:234 src/settings/menuPage.js:51
+#: src/settings/menuPage.js:94 src/settings/menuSettings/layoutTweaksPage.js:28
 #, javascript-format
 msgid "%s Layout Tweaks"
 msgstr "Dostrajanie układu %s"
 
-#: settings/Menu/LayoutTweaksPage.js:113 settings/Menu/LayoutTweaksPage.js:118
-#: settings/Menu/LayoutTweaksPage.js:731 settings/Menu/LayoutTweaksPage.js:860
-msgid "Extra Shortcuts"
-msgstr "Dodatkowe skróty"
+#: src/settings/generalPage.js:248 src/settings/generalPage.js:409
+msgid "Disabled"
+msgstr "Wyłączone"
 
-#: settings/Menu/LayoutTweaksPage.js:138
-msgid "Vertical Separator"
-msgstr "Pionowy separator"
+#: src/settings/generalPage.js:269
+msgid "ArcMenu Hotkeys"
+msgstr "Skróty klawiszowe menu"
 
-#: settings/Menu/LayoutTweaksPage.js:147
-msgid "Mouse Click"
-msgstr "Kliknięcie myszką"
+#: src/settings/generalPage.js:269
+msgid "Standalone Runner Hotkeys"
+msgstr "Skróty klawiszowe samodzielnego menu uruchamiania"
 
-#: settings/Menu/LayoutTweaksPage.js:148
-msgid "Mouse Hover"
-msgstr "Najechanie myszką"
+#: src/settings/generalPage.js:342
+msgid "Active Hotkeys"
+msgstr "Aktywne skróty klawiszowe"
 
-#: settings/Menu/LayoutTweaksPage.js:151
-msgid "Category Activation"
-msgstr "Aktywacja kategorii"
+#: src/settings/generalPage.js:348
+msgid "Hotkey Options"
+msgstr "Opcje skrótów klawiszowych"
 
-#: settings/Menu/LayoutTweaksPage.js:174
-msgid "Round"
-msgstr "Okrągły"
+#: src/settings/generalPage.js:361
+msgid "Super Hotkeys Override GNOME Overview Hotkey"
+msgstr "Nadpisanie skrótu klawiszowego Super przeglądu GNOME"
 
-#: settings/Menu/LayoutTweaksPage.js:175 settings/Menu/VisualSettings.js:185
-#: settings/Menu/VisualSettings.js:186 settings/Menu/VisualSettings.js:187
-msgid "Square"
-msgstr "Kwadratowy"
+#: src/settings/generalPage.js:375
+msgid "Open on Primary Monitor"
+msgstr "Otwieranie na głównym monitorze"
 
-#: settings/Menu/LayoutTweaksPage.js:177
-msgid "Avatar Icon Shape"
-msgstr "Kształt ikony awatara"
+#: src/settings/generalPage.js:386
+msgid "Type on your keyboard to add a new hotkey."
+msgstr "Naciśnij klawisze na klawiaturze, aby dodać nowy skrót."
 
-#: settings/Menu/LayoutTweaksPage.js:193 settings/Menu/LayoutTweaksPage.js:906
-msgid "Bottom"
-msgstr "U dołu"
+#: src/settings/generalPage.js:421
+msgid "Add Hotkey"
+msgstr "Dodaj skrót klawiszowy"
 
-#: settings/Menu/LayoutTweaksPage.js:194 settings/Menu/LayoutTweaksPage.js:456
-#: settings/Menu/LayoutTweaksPage.js:907
-msgid "Top"
-msgstr "U góry"
-
-#: settings/Menu/LayoutTweaksPage.js:197
-msgid "Searchbar Location"
-msgstr "Położenie paska wyszukiwania"
-
-#: settings/Menu/LayoutTweaksPage.js:218
-msgid "Flip Layout Horizontally"
-msgstr "Odbij układ w poziomie"
-
-#: settings/Menu/LayoutTweaksPage.js:234
-msgid "Disable User Avatar"
-msgstr "Wyłącz awatar użytkownika"
-
-#: settings/Menu/LayoutTweaksPage.js:274 settings/Menu/LayoutTweaksPage.js:578
-#: settings/Menu/LayoutTweaksPage.js:605 settings/Menu/LayoutTweaksPage.js:713
-#: settings/Menu/LayoutTweaksPage.js:802 settings/Menu/LayoutTweaksPage.js:827
-msgid "Default View"
-msgstr "Widok domyślny"
-
-#: settings/Menu/LayoutTweaksPage.js:301 settings/Menu/LayoutTweaksPage.js:354
-msgid "Disable Frequent Apps"
-msgstr "Wyłącz często używane programy"
-
-#: settings/Menu/LayoutTweaksPage.js:335
-msgid "Show Apps Grid"
-msgstr "Pokaż siatkę programów"
-
-#: settings/Menu/LayoutTweaksPage.js:368
-msgid "Disable Pinned Apps"
-msgstr "Wyłącz przypięte programy"
-
-#: settings/Menu/LayoutTweaksPage.js:394
-msgid "Activate on Hover"
-msgstr "Aktywuj po najechaniu"
-
-#: settings/Menu/LayoutTweaksPage.js:444
-msgid "Enable Activities Overview Shortcut"
-msgstr "Włącz skrót ekranu przeglądu"
-
-#: settings/Menu/LayoutTweaksPage.js:457
-msgid "Centered"
-msgstr "Wyśrodkowane"
-
-#: settings/Menu/LayoutTweaksPage.js:459
-msgid "Position"
-msgstr "Pozycja"
-
-#: settings/Menu/LayoutTweaksPage.js:470 settings/Menu/LayoutTweaksPage.js:616
-msgid "List"
-msgstr "Lista"
-
-#: settings/Menu/LayoutTweaksPage.js:471 settings/Menu/LayoutTweaksPage.js:617
-msgid "Grid"
-msgstr "Siatka"
-
-#: settings/Menu/LayoutTweaksPage.js:473 settings/Menu/LayoutTweaksPage.js:619
-msgid "Search Results Display Style"
-msgstr "Styl wyświetlania wyników wyszukiwania"
-
-#: settings/Menu/LayoutTweaksPage.js:500 settings/Menu/VisualSettings.js:315
-msgid "Width"
-msgstr "Szerokość"
-
-#: settings/Menu/LayoutTweaksPage.js:523 settings/Menu/VisualSettings.js:36
-#: settings/Menu/VisualSettings.js:334
-msgid "Height"
-msgstr "Wysokość"
-
-#: settings/Menu/LayoutTweaksPage.js:546 settings/Menu/ThemePage.js:197
-msgid "Font Size"
-msgstr "Wielkość czcionki"
-
-#: settings/Menu/LayoutTweaksPage.js:547 settings/MenuButtonPage.js:103
+#: src/settings/generalPage.js:492
 #, javascript-format
-msgid "%d Default Theme Value"
-msgstr "Domyślna wartość motywu %d"
+msgid "Conflict with <b>%s</b> hotkey"
+msgstr "Konflikt ze skrótem klawiszowym <b>%s</b>"
 
-#: settings/Menu/LayoutTweaksPage.js:561
-msgid "Show Frequent Apps"
-msgstr "Pokaż często używane programy"
+#: src/settings/generalPage.js:640
+msgid "Standlone Runner"
+msgstr "Samodzielne menu uruchamiania"
 
-#: settings/Menu/LayoutTweaksPage.js:633
-msgid "Position on Monitor"
-msgstr "Pozycja na monitorze"
+#: src/settings/iconChooserDialog.js:43 src/settings/iconChooserDialog.js:266
+msgid "Select"
+msgstr "Wybierz"
 
-#: settings/Menu/LayoutTweaksPage.js:691 settings/Menu/VisualSettings.js:77
-msgid "Right-Panel Width"
-msgstr "Szerokość prawego panelu"
-
-#: settings/Menu/LayoutTweaksPage.js:743 settings/Menu/LayoutTweaksPage.js:871
-msgid "External Devices"
-msgstr "Zewnętrzne urządzenia"
-
-#: settings/Menu/LayoutTweaksPage.js:789
-msgid "Nothing Yet!"
-msgstr "Jeszcze nic nie ma!"
-
-#: settings/Menu/LayoutTweaksPage.js:799 settings/Menu/LayoutTweaksPage.js:823
-#: settings/Menu/LayoutTweaksPage.js:838
-msgid "Categories List"
-msgstr "Lista kategorii"
-
-#: settings/Menu/LayoutTweaksPage.js:842
-msgid "'All Apps' Button Action"
-msgstr "Akcja przycisku 'Wszystkie programy'"
-
-#: settings/Menu/LayoutTweaksPage.js:893
-msgid "Category Quick Links"
-msgstr "Szybkie skróty kategorii"
-
-#: settings/Menu/LayoutTweaksPage.js:894
-msgid ""
-"Display quick links of extra categories on the home page\n"
-"Must also be enabled in 'Menu -> Extra Categories' section"
-msgstr ""
-"Wyświetlaj szybkie skróty dodatkowych kategorii na stronie głównej\n"
-"Musi również być włączone w 'Menu -> Dodatkowe kategorie'"
-
-#: settings/Menu/LayoutTweaksPage.js:909
-msgid "Quick Links Location"
-msgstr "Lokalizacja szybkich skrótów"
-
-#: settings/Menu/LayoutTweaksPage.js:941
-msgid "Enable Weather Widget"
-msgstr "Włącz widżet pogody"
-
-#: settings/Menu/LayoutTweaksPage.js:955
-msgid "Enable Clock Widget"
-msgstr "Włącz widżet zegara"
-
-#: settings/Menu/LayoutsPage.js:24
-msgid "Current Menu Layout"
-msgstr "Bieżący układ menu"
-
-#: settings/Menu/LayoutsPage.js:38
-msgid "Choose a new menu layout?"
-msgstr "Wybrać nowy układ menu?"
-
-#: settings/Menu/LayoutsPage.js:44
-#, javascript-format
-msgid "%s Menu Layouts"
-msgstr "Układy menu %s"
-
-#: settings/Menu/ListOtherPage.js:34
-msgid "Actions will be hidden from ArcMenu if not available on your system."
-msgstr ""
-"Akcje będą ukryte w menu programów, jeśli nie będą dostępne w Twoim systemie."
-
-#: settings/Menu/ListOtherPage.js:38
-msgid "Power Off / Log Out Buttons"
-msgstr "Przyciski wyłączania / wylogowywania"
-
-#: settings/Menu/ListOtherPage.js:41 settings/Menu/VisualSettings.js:111
-#: settings/Menu/VisualSettings.js:184 settings/Menu/VisualSettings.js:278
-msgid "Off"
-msgstr "Wyłączono"
-
-#: settings/Menu/ListOtherPage.js:42
-msgid "Power Buttons"
-msgstr "Przyciski zasilania"
-
-#: settings/Menu/ListOtherPage.js:43
-msgid "Power Menu"
-msgstr "Menu zasilania"
-
-#: settings/Menu/ListOtherPage.js:45
-msgid "Override Display Style"
-msgstr "Nadpisz styl wyświetlania"
-
-#: settings/Menu/ListPinnedPage.js:64 settings/Menu/ListPinnedPage.js:67
-#: settings/Menu/ListPinnedPage.js:73 settings/Menu/ListPinnedPage.js:78
-msgid "Add More Apps"
-msgstr "Dodaj więcej programów"
-
-#: settings/Menu/ListPinnedPage.js:70
-msgid "Add Default User Directories"
-msgstr "Dodaj domyślne katalogi użytkownika"
-
-#: settings/Menu/ListPinnedPage.js:76
-msgid "Add More Shortcuts"
-msgstr "Dodaj więcej skrótów"
-
-#: settings/Menu/ListPinnedPage.js:142
-msgid "Add Custom Shortcut"
-msgstr "Dodaj własny skrót"
-
-#: settings/Menu/ListPinnedPage.js:233
-msgid "Invalid Shortcut"
-msgstr "Nieprawidłowy skórt"
-
-#: settings/Menu/ListPinnedPage.js:325
-msgid "Add to your Pinned Apps"
-msgstr "Dodaj to swoich przypiętych programów"
-
-#: settings/Menu/ListPinnedPage.js:327
-msgid "Add to your Extra Shortcuts"
-msgstr "Dodaj to Twoich dodatkowych skrótów"
-
-#: settings/Menu/ListPinnedPage.js:329
-msgid "Select Application Shortcuts"
-msgstr "Wybierz skrót programu"
-
-#: settings/Menu/ListPinnedPage.js:331
-msgid "Select Directory Shortcuts"
-msgstr "Wybierz skrót katalogu"
-
-#: settings/Menu/ListPinnedPage.js:333
-msgid "Add to the Context Menu"
-msgstr "Dodaj do menu kontekstowego"
-
-#: settings/Menu/ListPinnedPage.js:347 settings/Menu/ListPinnedPage.js:358
-#: settings/Menu/ListPinnedPage.js:381 settings/Menu/ListPinnedPage.js:386
-msgid "Separator"
-msgstr "Separator"
-
-#: settings/Menu/ListPinnedPage.js:348 settings/Menu/ListPinnedPage.js:359
-msgid "Spacer"
-msgstr "Odstęp"
-
-#: settings/Menu/ListPinnedPage.js:354
-msgid "Run Command..."
-msgstr "Uruchom polecenie"
-
-#: settings/Menu/ListPinnedPage.js:357
-msgid "Show All Apps"
-msgstr "Pokaż wszystkie programy"
-
-#: settings/Menu/ListPinnedPage.js:366
-msgid "Menu Settings"
-msgstr "Ustawienia menu"
-
-#: settings/Menu/ListPinnedPage.js:368
-msgid "Menu Theming"
-msgstr "Ustawienia motywu"
-
-#: settings/Menu/ListPinnedPage.js:370
-msgid "Change Menu Layout"
-msgstr "Zmień układ menu"
-
-#: settings/Menu/ListPinnedPage.js:372
-msgid "Menu Button Settings"
-msgstr "Ustawienia przycisku menu"
-
-#: settings/Menu/ListPinnedPage.js:375
-msgid "Panel Extension Settings"
-msgstr "Ustawienia panelu rozszerzeń"
-
-#: settings/Menu/ListPinnedPage.js:379 settings/MenuPage.js:144
-msgid "Power Options"
-msgstr "Opcje zasilania"
-
-#: settings/Menu/ListPinnedPage.js:404
-msgid "Documents"
-msgstr "Dokumenty"
-
-#: settings/Menu/ListPinnedPage.js:406
-msgid "Downloads"
-msgstr "Pobrane"
-
-#: settings/Menu/ListPinnedPage.js:408
-msgid "Music"
-msgstr "Muzyka"
-
-#: settings/Menu/ListPinnedPage.js:409
-msgid "Pictures"
-msgstr "Obrazy"
-
-#: settings/Menu/ListPinnedPage.js:410
-msgid "Videos"
-msgstr "Wideo"
-
-#: settings/Menu/ListPinnedPage.js:413
-msgid "Recent"
-msgstr "Ostatnie"
-
-#: settings/Menu/ListPinnedPage.js:440
-msgid "Dash to Panel or App Icons Taskbar"
-msgstr "Dash to Panel lub App Icons Taskbar"
-
-#: settings/Menu/ListPinnedPage.js:521
-#, javascript-format
-msgid "%s has been added"
-msgstr "%s został dodany"
-
-#: settings/Menu/ListPinnedPage.js:532
-#, javascript-format
-msgid "%s has been removed"
-msgstr "%s został usunięty"
-
-#: settings/Menu/ListPinnedPage.js:556
-msgid "Add a Custom Shortcut"
-msgstr "Dodaj własny skrót"
-
-#: settings/Menu/ListPinnedPage.js:566
-msgid "Edit Pinned App"
-msgstr "Edytuj przypięty program"
-
-#: settings/Menu/ListPinnedPage.js:568
-msgid "Edit Shortcut"
-msgstr "Edytuj skrót"
-
-#: settings/Menu/ListPinnedPage.js:580
-msgid "Title"
-msgstr "Tytuł"
-
-#: settings/Menu/ListPinnedPage.js:592 settings/MenuButtonPage.js:59
-#: settings/MenuButtonPage.js:156
-msgid "Icon"
-msgstr "Ikona"
-
-#: settings/Menu/ListPinnedPage.js:605 settings/MenuButtonPage.js:159
-msgid "Browse..."
-msgstr "Przeglądaj"
-
-#: settings/Menu/ListPinnedPage.js:611 settings/MenuButtonPage.js:617
+#: src/settings/iconChooserDialog.js:43 src/settings/iconChooserDialog.js:260
 msgid "Select an Icon"
-msgstr "Wybierz ikonę"
+msgstr "Wybór ikony"
 
-#: settings/Menu/ListPinnedPage.js:640
-msgid "Command"
-msgstr "Polecenie"
+#: src/settings/iconChooserDialog.js:58
+msgid "Search icons…"
+msgstr "Wyszukiwanie ikon…"
 
-#: settings/Menu/ListPinnedPage.js:640
-msgid "Directory"
-msgstr "Katalog"
+#: src/settings/iconChooserDialog.js:102
+msgid "Browse Files..."
+msgstr "Przeglądaj pliki..."
 
-#: settings/Menu/ListPinnedPage.js:653
-msgid "Add"
-msgstr "Dodaj"
+#: src/settings/iconChooserDialog.js:183 src/settings/iconChooserDialog.js:189
+msgid "All"
+msgstr "Wszystkie"
 
-#: settings/Menu/SearchOptionsPage.js:22
-msgid "Extra Search Providers"
-msgstr "Dodatkowi dostawcy wyszukiwania"
+#: src/settings/iconChooserDialog.js:184
+#: src/settings/menuSettings/fineTunePage.js:91
+msgid "Symbolic"
+msgstr "Symboliczne"
 
-#: settings/Menu/SearchOptionsPage.js:33
-msgid "Search for open windows across all workspaces"
-msgstr "Wyszukaj otwarte okna we wszystkich obszarach roboczych"
+#: src/settings/iconChooserDialog.js:185
+#: src/settings/menuSettings/fineTunePage.js:90
+msgid "Full Color"
+msgstr "Pełny kolor"
 
-#: settings/Menu/SearchOptionsPage.js:47
-msgid "Search for recent files"
-msgstr "Wyszukaj ostatnie pliki"
+#: src/settings/iconChooserDialog.js:186
+msgid "Type"
+msgstr "Typ"
 
-#: settings/Menu/SearchOptionsPage.js:55 settings/MenuPage.js:134
-msgid "Search Options"
-msgstr "Opcje wyszukiwania"
+#: src/settings/iconChooserDialog.js:190
+msgid "Extension"
+msgstr "Rozszerzenie"
 
-#: settings/Menu/SearchOptionsPage.js:66
-msgid "Show Search Result Descriptions"
-msgstr "Pokaż opisy wyników wyszukiwania"
+#: src/settings/iconChooserDialog.js:191
+msgid "Distros"
+msgstr "Dystrybucje"
 
-#: settings/Menu/SearchOptionsPage.js:81
-msgid "Highlight search result terms"
-msgstr "Wyróżnij wyniki wyszukiwania"
+#: src/settings/iconChooserDialog.js:193
+msgid "Category"
+msgstr "Kategoria"
 
-#: settings/Menu/SearchOptionsPage.js:100
-msgid "Max Search Results"
-msgstr "Maksymalna liczba wyników wyszukiwania"
+#: src/settings/iconChooserDialog.js:207
+msgid "Filter"
+msgstr "Filtr"
 
-#: settings/Menu/SearchOptionsPage.js:144
-msgid "Search Box Border Radius"
-msgstr "Promień ramki pola wyszukiwania"
+#: src/settings/menuButtonPage.js:16
+msgid "Menu Button"
+msgstr "Przycisk menu"
 
-#: settings/Menu/SubPage.js:44 settings/MenuButtonPage.js:29
+#: src/settings/menuButtonPage.js:27 src/settings/menuSettings/subPage.js:45
 msgid "Reset settings"
-msgstr "Przywracanie ustawień"
+msgstr "Resetowanie ustawień"
 
-#: settings/Menu/SubPage.js:49 settings/MenuButtonPage.js:37
+#: src/settings/menuButtonPage.js:35 src/settings/menuSettings/subPage.js:50
 #, javascript-format
 msgid "Reset all %s settings?"
-msgstr "Przywrócić wszystkie ustawienia %s?"
+msgstr "Zresetować wszystkie ustawienia %s?"
 
-#: settings/Menu/SubPage.js:50 settings/MenuButtonPage.js:38
+#: src/settings/menuButtonPage.js:36 src/settings/menuSettings/subPage.js:51
 #, javascript-format
 msgid "All %s settings will be reset to the default value."
 msgstr "Wszystkie ustawienia %s zostaną przywrócone do wartości domyślnych."
 
-#: settings/Menu/ThemePage.js:39
-msgid "Override Theme"
-msgstr "Nadpisz motyw"
-
-#: settings/Menu/ThemePage.js:40 settings/MenuButtonPage.js:249
-msgid "Results may vary with third party themes"
-msgstr "Wynik może się różnić w zależności od motywów"
-
-#: settings/Menu/ThemePage.js:47 settings/Menu/ThemingDialog.js:67
-#: settings/Menu/ThemingDialog.js:75 settings/Menu/ThemingDialog.js:141
-msgid "Menu Themes"
-msgstr "Menu motywów"
-
-#: settings/Menu/ThemePage.js:119
-msgid "Current Theme"
-msgstr "Obecny motyw"
-
-#: settings/Menu/ThemePage.js:147
-msgid "Save as Theme"
-msgstr "Zapisz jako motyw"
-
-#: settings/Menu/ThemePage.js:177
-msgid "Menu Styling"
-msgstr "Stylizacja menu"
-
-#: settings/Menu/ThemePage.js:182 settings/Menu/ThemePage.js:208
-#: settings/Menu/ThemePage.js:214 settings/MenuButtonPage.js:256
-#: settings/MenuButtonPage.js:259 settings/MenuButtonPage.js:265
-msgid "Background Color"
-msgstr "Drugoplanowy kolor"
-
-#: settings/Menu/ThemePage.js:185 settings/Menu/ThemePage.js:211
-#: settings/Menu/ThemePage.js:217 settings/MenuButtonPage.js:253
-#: settings/MenuButtonPage.js:262 settings/MenuButtonPage.js:268
-msgid "Foreground Color"
-msgstr "Pierwszoplanowy kolor"
-
-#: settings/Menu/ThemePage.js:188 settings/MenuButtonPage.js:279
-msgid "Border Color"
-msgstr "Kolor"
-
-#: settings/Menu/ThemePage.js:191 settings/MenuButtonPage.js:275
-msgid "Border Width"
-msgstr "Szerokość"
-
-#: settings/Menu/ThemePage.js:194 settings/MenuButtonPage.js:271
-msgid "Border Radius"
-msgstr "Zaokrąglenie"
-
-#: settings/Menu/ThemePage.js:200
-msgid "Separator Color"
-msgstr "Kolor separatora"
-
-#: settings/Menu/ThemePage.js:204
-msgid "Menu Items Styling"
-msgstr "Stylizacja pozycji menu"
-
-# Przydałoby się lepsze tłumaczenia
-# Can't find better translation
-#: settings/Menu/ThemePage.js:208 settings/Menu/ThemePage.js:211
-#: settings/MenuButtonPage.js:259 settings/MenuButtonPage.js:262
-msgid "Hover"
-msgstr "Najechanie"
-
-#: settings/Menu/ThemePage.js:214 settings/Menu/ThemePage.js:217
-#: settings/MenuButtonPage.js:265 settings/MenuButtonPage.js:268
-msgid "Active"
-msgstr "Aktywny"
-
-#: settings/Menu/ThemingDialog.js:15
-msgid "Save Theme As..."
-msgstr "Zapisz motyw jako"
-
-#: settings/Menu/ThemingDialog.js:27
-msgid "Theme Name"
-msgstr "Nazwa"
-
-#: settings/Menu/ThemingDialog.js:44
-msgid "Save Theme"
-msgstr "Zapisz"
-
-#: settings/Menu/ThemingDialog.js:60
-msgid "Manage Themes"
-msgstr "Zarządzaj motywami"
-
-#: settings/Menu/ThemingDialog.js:322
-msgid "Save Themes"
-msgstr "Zapisz"
-
-#: settings/Menu/ThemingDialog.js:324
-msgid "Load Themes"
-msgstr "Wczytaj"
-
-#: settings/Menu/ThemingDialog.js:377
-#, javascript-format
-msgid "%s has been selected"
-msgstr "%s został wybrany"
-
-#: settings/Menu/ThemingDialog.js:389
-#, javascript-format
-msgid "%s has been unselected"
-msgstr "%s został odzaczony"
-
-#: settings/Menu/VisualSettings.js:18
-msgid "Menu Size"
-msgstr "Rozmiar menu"
-
-#: settings/Menu/VisualSettings.js:56
-msgid "Left-Panel Width"
-msgstr "Szerokość lewego panela"
-
-#: settings/Menu/VisualSettings.js:57 settings/Menu/VisualSettings.js:78
-msgid "Traditional Layouts"
-msgstr "Tradycyjne układy"
-
-#: settings/Menu/VisualSettings.js:98
-msgid "Width Offset"
-msgstr "Przesunięcie szerokości"
-
-#: settings/Menu/VisualSettings.js:99 settings/Menu/VisualSettings.js:193
-msgid "Non-Traditional Layouts"
-msgstr "Nietradycyjne układy"
-
-#: settings/Menu/VisualSettings.js:106
-msgid "Menu Location"
-msgstr "Lokalizacja menu"
-
-#: settings/Menu/VisualSettings.js:112
-msgid "Top Centered"
-msgstr "Wyśrodkowany do góry"
-
-#: settings/Menu/VisualSettings.js:113
-msgid "Top Left"
-msgstr "Z lewej u góry"
-
-#: settings/Menu/VisualSettings.js:114
-msgid "Top Right"
-msgstr "Z prawej u gory"
-
-#: settings/Menu/VisualSettings.js:115
-msgid "Bottom Centered"
-msgstr "Wyśrodkowany do dołu"
-
-#: settings/Menu/VisualSettings.js:116
-msgid "Bottom Left"
-msgstr "U dołu po lewej"
-
-#: settings/Menu/VisualSettings.js:117
-msgid "Bottom Right"
-msgstr "U dołu po prawej"
-
-#: settings/Menu/VisualSettings.js:118
-msgid "Left Centered"
-msgstr "Wyśrodkowane do lewej"
-
-#: settings/Menu/VisualSettings.js:119
-msgid "Right Centered"
-msgstr "Wyśrodkowane do prawej"
-
-#: settings/Menu/VisualSettings.js:120
-msgid "Monitor Centered"
-msgstr "Wyśrodkowane względem ekranu"
-
-#: settings/Menu/VisualSettings.js:122
-msgid "Override Menu Location"
-msgstr "Nadpisz lokalizację menu"
-
-# Przydałoby się lepsze tłumaczenia
-# Can't find better translation
-#: settings/Menu/VisualSettings.js:163
-msgid "Override Menu Rise"
-msgstr "Nadpisz podnoszenie menu"
-
-#: settings/Menu/VisualSettings.js:164
-msgid "Menu Distance from Panel and Screen Edge"
-msgstr "Odległość menu od panelu i krawędzi ekranu"
-
-#: settings/Menu/VisualSettings.js:178
-msgid "Override Icon Sizes"
-msgstr "Nadpisz rozmiary ikon"
-
-#: settings/Menu/VisualSettings.js:179
-msgid "Override the icon size of various menu items"
-msgstr "Zmodyfikuj rozmiar ikon różnych elementów menu"
-
-#: settings/Menu/VisualSettings.js:185 settings/Menu/VisualSettings.js:188
-#: settings/Menu/VisualSettings.js:280
-msgid "Small"
-msgstr "Mały"
-
-#: settings/Menu/VisualSettings.js:186 settings/Menu/VisualSettings.js:189
-#: settings/Menu/VisualSettings.js:281
-msgid "Medium"
-msgstr "Średni"
-
-#: settings/Menu/VisualSettings.js:187 settings/Menu/VisualSettings.js:190
-#: settings/Menu/VisualSettings.js:282
-msgid "Large"
-msgstr "Duży"
-
-#: settings/Menu/VisualSettings.js:188 settings/Menu/VisualSettings.js:189
-#: settings/Menu/VisualSettings.js:190
-msgid "Wide"
-msgstr "Szeroki"
-
-#: settings/Menu/VisualSettings.js:191 settings/MenuButtonPage.js:486
-msgid "Custom"
-msgstr "Niestandardowe"
-
-#: settings/Menu/VisualSettings.js:193
-msgid "Grid Menu Items"
-msgstr "Siatka elementów menu"
-
-#: settings/Menu/VisualSettings.js:194
-msgid "Apps, Pinned Apps, Shortcuts, Grid Search Results"
-msgstr "Programy, przypięte programy, skróty, wyniki wyszukiwania siatki"
-
-#: settings/Menu/VisualSettings.js:224
-msgid "Applications"
-msgstr "Programy"
-
-#: settings/Menu/VisualSettings.js:225
-msgid "Apps, Pinned Apps, Items within Category, List Search Results"
-msgstr ""
-"Programy, przypięte programy, elementy w kategorii, wyniki wyszukiwania listy"
-
-#: settings/Menu/VisualSettings.js:232
-msgid "Directory / Application / Other Shortcuts, Power Menu"
-msgstr "Katalog / Program / Inne skróty, Menu zasilania"
-
-#: settings/Menu/VisualSettings.js:238
-msgid "Application Categories"
-msgstr "Kategorie programów"
-
-#: settings/Menu/VisualSettings.js:244
-msgid "Button Widgets"
-msgstr "Widżety przycisków"
-
-#: settings/Menu/VisualSettings.js:245
-msgid "Power Buttons, Unity Bottom Bar, Mint Side Bar, etc"
-msgstr "Przyciski zasilania, dolny pasek Unity, pasek boczny Mint, itp"
-
-#: settings/Menu/VisualSettings.js:251
-msgid "Miscellaneous"
-msgstr "Rózne"
-
-#: settings/Menu/VisualSettings.js:252
-msgid "Avatar, Search, Navigation Icons"
-msgstr "Awatar, wyszukiwanie, ikony nawigacji"
-
-#: settings/Menu/VisualSettings.js:279
-msgid "Extra Small"
-msgstr "Bardzo mały"
-
-#: settings/Menu/VisualSettings.js:283
-msgid "Extra Large"
-msgstr "Bardzo duży"
-
-#: settings/Menu/VisualSettings.js:286 settings/MenuButtonPage.js:63
-msgid "Hidden"
-msgstr "Ukryty"
-
-#: settings/Menu/VisualSettings.js:305
-msgid "Custom Grid Icon Size"
-msgstr "Niestandardowy rozmiar ikony siatki"
-
-#: settings/Menu/VisualSettings.js:353 settings/MenuButtonPage.js:193
-msgid "Icon Size"
-msgstr "Rozmiar ikon"
-
-#: settings/MenuButtonPage.js:18
-msgid "Menu Button"
-msgstr "Przycisk menu"
-
-#: settings/MenuButtonPage.js:54
+#: src/settings/menuButtonPage.js:52
 msgid "Appearance"
 msgstr "Wygląd"
 
-#: settings/MenuButtonPage.js:60 settings/MenuButtonPage.js:143
+#: src/settings/menuButtonPage.js:57 src/settings/menuButtonPage.js:154
+#: src/settings/menuSettings/listPinnedPage.js:599
+msgid "Icon"
+msgstr "Ikona"
+
+#: src/settings/menuButtonPage.js:58 src/settings/menuButtonPage.js:141
 msgid "Text"
 msgstr "Tekst"
 
-#: settings/MenuButtonPage.js:61
+#: src/settings/menuButtonPage.js:59
 msgid "Icon and Text"
 msgstr "Ikona i tekst"
 
-#: settings/MenuButtonPage.js:62
+#: src/settings/menuButtonPage.js:60
 msgid "Text and Icon"
 msgstr "Tekst i ikona"
 
-#: settings/MenuButtonPage.js:65
+#: src/settings/menuButtonPage.js:61
+#: src/settings/menuSettings/visualSettings.js:379
+msgid "Hidden"
+msgstr "Ukryte"
+
+#: src/settings/menuButtonPage.js:63
+#: src/settings/menuSettings/listOtherPage.js:38
 msgid "Display Style"
 msgstr "Styl wyświetlania"
 
-# Przydałoby się lepsze tłumaczenia
-# Can't find better translation
-#: settings/MenuButtonPage.js:102
+#: src/settings/menuButtonPage.js:100
 msgid "Padding"
-msgstr "Wypełnienie"
+msgstr "Dopełnienie"
 
-#: settings/MenuButtonPage.js:170
+#: src/settings/menuButtonPage.js:101
+#: src/settings/menuSettings/layoutTweaksPage.js:563
+#, javascript-format
+msgid "%d Default Theme Value"
+msgstr "%d (domyślna wartość motywu)"
+
+#: src/settings/menuButtonPage.js:157
+#: src/settings/menuSettings/listPinnedPage.js:606
+msgid "Browse..."
+msgstr "Przeglądaj..."
+
+#: src/settings/menuButtonPage.js:171
 msgid "Choose a New Icon"
-msgstr "Wybierz nową ikonę"
+msgstr "Wybór nowej ikony"
 
-#: settings/MenuButtonPage.js:206
+#: src/settings/menuButtonPage.js:194
+#: src/settings/menuSettings/visualSettings.js:383
+msgid "Icon Size"
+msgstr "Rozmiar ikony"
+
+#: src/settings/menuButtonPage.js:207
 msgid "Click Options"
 msgstr "Opcje kliknięcia"
 
-#: settings/MenuButtonPage.js:212
+#: src/settings/menuButtonPage.js:213
 msgid "Context Menu"
 msgstr "Menu kontekstowe"
 
-#: settings/MenuButtonPage.js:213
+#: src/settings/menuButtonPage.js:214
 msgid "None"
 msgstr "Brak"
 
-#: settings/MenuButtonPage.js:216
+#: src/settings/menuButtonPage.js:217
 msgid "Left Click"
-msgstr "LPM"
+msgstr "Lewy przycisk"
 
-#: settings/MenuButtonPage.js:226
+#: src/settings/menuButtonPage.js:227
 msgid "Right Click"
-msgstr "PPM"
+msgstr "Prawy przycisk"
 
-#: settings/MenuButtonPage.js:236
+#: src/settings/menuButtonPage.js:237
 msgid "Middle Click"
-msgstr "ŚPM"
+msgstr "Środkowy przycisk"
 
-#: settings/MenuButtonPage.js:248
+#: src/settings/menuButtonPage.js:249
 msgid "Styling"
-msgstr "Styl"
+msgstr "Stylizacja"
 
-#: settings/MenuButtonPage.js:276
+#: src/settings/menuButtonPage.js:250 src/settings/menuSettings/themePage.js:40
+msgid "Results may vary with third party themes"
+msgstr "Wyniki mogą się różnić w przypadku motywów zewnętrznych"
+
+#: src/settings/menuButtonPage.js:254 src/settings/menuButtonPage.js:263
+#: src/settings/menuButtonPage.js:269
+#: src/settings/menuSettings/themePage.js:185
+#: src/settings/menuSettings/themePage.js:211
+#: src/settings/menuSettings/themePage.js:217
+msgid "Foreground Color"
+msgstr "Kolor pierwszoplanowy"
+
+#: src/settings/menuButtonPage.js:257 src/settings/menuButtonPage.js:260
+#: src/settings/menuButtonPage.js:266
+#: src/settings/menuSettings/themePage.js:182
+#: src/settings/menuSettings/themePage.js:208
+#: src/settings/menuSettings/themePage.js:214
+msgid "Background Color"
+msgstr "Kolor tła"
+
+#: src/settings/menuButtonPage.js:260 src/settings/menuButtonPage.js:263
+#: src/settings/menuSettings/themePage.js:208
+#: src/settings/menuSettings/themePage.js:211
+msgid "Hover"
+msgstr "Najechanie kursorem"
+
+#: src/settings/menuButtonPage.js:266 src/settings/menuButtonPage.js:269
+#: src/settings/menuSettings/themePage.js:214
+#: src/settings/menuSettings/themePage.js:217
+msgid "Active"
+msgstr "Aktywne"
+
+#: src/settings/menuButtonPage.js:272
+#: src/settings/menuSettings/themePage.js:194
+msgid "Border Radius"
+msgstr "Promień obramowania"
+
+#: src/settings/menuButtonPage.js:276
+#: src/settings/menuSettings/themePage.js:191
+msgid "Border Width"
+msgstr "Szerokość obramowania"
+
+#: src/settings/menuButtonPage.js:277
 msgid "Background colors required if set to 0"
-msgstr "Wymagany kolor drugoplanowy, jeśli ustawiona jest wartość 0"
+msgstr "Wymagane kolory tła, jeśli ustawiono 0"
 
-#: settings/MenuButtonPage.js:424
-msgid "Menu Button Icons"
-msgstr "Ikony przycisku menu"
+#: src/settings/menuButtonPage.js:280
+#: src/settings/menuSettings/themePage.js:188
+msgid "Border Color"
+msgstr "Kolor obramowania"
 
-#: settings/MenuButtonPage.js:428
-msgid "Icons"
-msgstr "Ikony"
-
-#: settings/MenuButtonPage.js:448
-msgid "Distros"
-msgstr "Dystrybucje"
-
-#: settings/MenuButtonPage.js:454
-msgid "Legal Disclaimer"
-msgstr "Zastrzeżenie prawne"
-
-#: settings/MenuButtonPage.js:520
-msgid "Browse Files..."
-msgstr "Przeglądaj pliki"
-
-#: settings/MenuButtonPage.js:525
-msgid "Select an Image File"
-msgstr "Wybierz plik obrazu"
-
-#: settings/MenuButtonPage.js:533 settings/MenuButtonPage.js:715
-msgid "Select"
-msgstr "Wybierz"
-
-#: settings/MenuButtonPage.js:552
-msgid "Browse Icons..."
-msgstr "Przeglądaj ikony"
-
-#: settings/MenuButtonPage.js:622
-msgid "System Icons"
-msgstr "Ikony systemowe"
-
-#: settings/MenuButtonPage.js:626
-msgid "Search..."
-msgstr "Wyszukaj"
-
-#: settings/MenuButtonPage.js:735
-msgid "Legal Disclaimer for Distro Icons"
-msgstr "Zastrzeżenia prawne dotyczące ikon dystrybucji"
-
-#: settings/MenuPage.js:24
+#: src/settings/menuPage.js:24
 msgid "Menu"
 msgstr "Menu"
 
-#: settings/MenuPage.js:32
+#: src/settings/menuPage.js:33
 msgid "How should the menu look?"
-msgstr "Wygląd menu"
+msgstr "Jak powinno wyglądać menu?"
 
-#: settings/MenuPage.js:39
+#: src/settings/menuPage.js:40
 msgid "Menu Layout"
 msgstr "Układ menu"
 
-#: settings/MenuPage.js:40
+#: src/settings/menuPage.js:41
 msgid "Choose a layout style for the menu"
-msgstr "Wybierz styl układu menu"
+msgstr "Wybierz styl układu dla menu"
 
-#: settings/MenuPage.js:55
+#: src/settings/menuPage.js:57
 msgid "Menu Theme"
-msgstr "Menu motywu"
+msgstr "Motyw menu"
 
-#: settings/MenuPage.js:56
+#: src/settings/menuPage.js:58
 msgid "Modify menu colors, font size, and border"
-msgstr "Zmodyfikuj kolory menu, rozmiar czcionki i obramowania"
+msgstr "Modyfikacja kolorów, rozmiaru czcionki i obramowania menu"
 
-#: settings/MenuPage.js:65
+#: src/settings/menuPage.js:67
 msgid "Menu Visual Appearance"
-msgstr "Wygląd przycisku menu"
+msgstr "Wygląd wizualny menu"
 
-#: settings/MenuPage.js:66
+#: src/settings/menuPage.js:68
 msgid "Change menu height, width, location, and icon sizes"
-msgstr "Zmień wysokość, szerokość, położenie i rozmiary menu"
+msgstr "Zmiana wysokości, szerokości, lokalizacji i rozmiarów ikon menu"
 
-#: settings/MenuPage.js:75
+#: src/settings/menuPage.js:77
 msgid "Fine Tune"
 msgstr "Dostrajanie"
 
-#: settings/MenuPage.js:76
-msgid "Adjust less commonly used visual settings"
-msgstr "Dostosuj rzadziej używane ustawienia wizualne"
+#: src/settings/menuPage.js:78
+msgid "Adjust less commonly used settings"
+msgstr "Dostosowanie rzadziej używanych ustawień"
 
-#: settings/MenuPage.js:85
+#: src/settings/menuPage.js:87
 msgid "What should show on the menu?"
-msgstr "Elementy menu"
+msgstr "Co powinno być wyświetlane w menu?"
 
-#: settings/MenuPage.js:92
+#: src/settings/menuPage.js:95
 msgid "Settings specific to the current menu layout"
 msgstr "Ustawienia specyficzne dla bieżącego układu menu"
 
-#: settings/MenuPage.js:112
+#: src/settings/menuPage.js:115
 msgid "Directory Shortcuts"
-msgstr "Skróty katalogów"
+msgstr "Skróty do katalogów"
 
-#: settings/MenuPage.js:145
+#: src/settings/menuPage.js:137
+#: src/settings/menuSettings/searchOptionsPage.js:16
+msgid "Search Options"
+msgstr "Opcje wyszukiwania"
+
+#: src/settings/menuPage.js:147 src/settings/menuSettings/listPinnedPage.js:387
+msgid "Power Options"
+msgstr "Opcje zasilania"
+
+#: src/settings/menuPage.js:148
 msgid "Choose which power options to show and the display style"
-msgstr "Wybierz opcje zasilania i styl wyświetlania"
+msgstr "Wybierz wyświetlane opcje zasilania i ich styl"
 
-#: settings/MenuPage.js:156
+#: src/settings/menuPage.js:159
 msgid "Extra Categories"
 msgstr "Dodatkowe kategorie"
 
-#: settings/MenuPage.js:158
+#: src/settings/menuPage.js:161
 msgid "Add or remove additional custom categories"
-msgstr "Dodaj lub usuń dodatkowe kategorie niestandardowe"
+msgstr "Dodawanie lub usuwanie dodatkowych kategorii niestandardowych"
 
-#: settings/MenuPage.js:168
+#: src/settings/menuPage.js:171
 msgid "What should show on the context menu?"
-msgstr "Menu kontekstowe"
+msgstr "Co powinno być wyświetlane w menu kontekstowym?"
 
-#: settings/MenuPage.js:173
+#: src/settings/menuPage.js:176
 msgid "Modify ArcMenu Context Menu"
-msgstr "Zmodyfikuj menu kontekstowe menu programów"
+msgstr "Modyfikacja menu kontekstowego menu"
+
+#: src/settings/menuSettings/fineTunePage.js:29
+msgid "Show Category Sub Menus"
+msgstr "Wyświetlanie podmenu kategorii"
+
+#: src/settings/menuSettings/fineTunePage.js:32
+msgid "Show Application Descriptions"
+msgstr "Wyświetlanie opisów programów"
+
+#: src/settings/menuSettings/fineTunePage.js:35
+msgid "Show Generic Application Names"
+msgstr "Wyświetlanie ogólnych nazw programów"
+
+#: src/settings/menuSettings/fineTunePage.js:38
+msgid "Show Hidden Recent Files"
+msgstr "Wyświetlanie ukrytych ostatnich plików"
+
+#: src/settings/menuSettings/fineTunePage.js:42
+msgid "Allow application labels to span multiple lines on grid style layouts"
+msgstr ""
+"Zezwalanie na zawijanie etykiet programów do wielu wierszy w układach o "
+"stylu siatki"
+
+#: src/settings/menuSettings/fineTunePage.js:42
+msgid "Show Multi Lined Labels"
+msgstr "Etykiety wielowierszowe"
+
+#: src/settings/menuSettings/fineTunePage.js:45
+msgid "Show Tooltips"
+msgstr "Wyświetlanie podpowiedzi"
+
+#: src/settings/menuSettings/fineTunePage.js:49
+#: src/settings/menuSettings/fineTunePage.js:53
+msgid "For All Apps sections"
+msgstr "Dla sekcji 'Wszystkie programy'"
+
+#: src/settings/menuSettings/fineTunePage.js:49
+msgid "Group Apps Alphabetically on List Views"
+msgstr "Grupowanie programów alfabetycznie w widoku listy"
+
+#: src/settings/menuSettings/fineTunePage.js:53
+msgid "Group Apps Alphabetically on Grid Views"
+msgstr "Grupowanie programów alfabetycznie w widoku siatki"
+
+#: src/settings/menuSettings/fineTunePage.js:56
+msgid "Activate App Window on Launch"
+msgstr "Aktywacja okna programu przy uruchomieniu"
+
+#: src/settings/menuSettings/fineTunePage.js:57
+msgid ""
+"Launching an app activates its existing window if one is open; otherwise, it "
+"launches a new instance. Hold Ctrl while launching or middle-click to open a "
+"new window."
+msgstr ""
+"Uruchomienie programu aktywuje jego istniejące okno, jeśli jest otwarte; w "
+"przeciwnym razie uruchamia nową instancję. Przytrzymaj Ctrl podczas "
+"uruchamiania lub kliknij środkowym przyciskiem myszy, aby otworzyć nowe okno."
+
+#: src/settings/menuSettings/fineTunePage.js:60
+msgid "Keep ArcMenu Open on Ctrl+Click"
+msgstr "Pozostawienie menu otwartego przy Ctrl+kliknięcie"
+
+#: src/settings/menuSettings/fineTunePage.js:61
+msgid ""
+"Prevents the menu from closing when activating items while holding Ctrl."
+msgstr ""
+"Zapobiega zamykaniu menu podczas aktywacji elementów z przytrzymanym "
+"klawiszem Ctrl."
+
+#: src/settings/menuSettings/fineTunePage.js:65
+msgid "Scrollview Options"
+msgstr "Opcje widoku przewijania"
+
+#: src/settings/menuSettings/fineTunePage.js:69
+msgid "Scrollview Fade Effects"
+msgstr "Efekty zanikania widoku przewijania"
+
+#: src/settings/menuSettings/fineTunePage.js:74
+msgid "Show Scrollbars"
+msgstr "Wyświetlanie pasków przewijania"
+
+#: src/settings/menuSettings/fineTunePage.js:81
+msgid "Overlay Scrollbars"
+msgstr "Nakładane paski przewijania"
+
+#: src/settings/menuSettings/fineTunePage.js:85
+msgid "Icon Style"
+msgstr "Styl ikon"
+
+#: src/settings/menuSettings/fineTunePage.js:93
+msgid "Category Icons"
+msgstr "Ikony kategorii"
+
+#: src/settings/menuSettings/fineTunePage.js:108
+msgid "Shortcut Icons"
+msgstr "Ikony skrótów"
+
+#: src/settings/menuSettings/fineTunePage.js:123
+msgid "Button Icons"
+msgstr "Ikony przycisków"
+
+#: src/settings/menuSettings/fineTunePage.js:138
+msgid "New Apps Tracker"
+msgstr "Śledzenie nowych programów"
+
+#: src/settings/menuSettings/fineTunePage.js:142
+msgid "Enable"
+msgstr "Włącz"
+
+#: src/settings/menuSettings/fineTunePage.js:147
+msgid "Clear All"
+msgstr "Wyczyść wszystko"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:54
+#: src/settings/menuSettings/layoutTweaksPage.js:59
+#: src/settings/menuSettings/layoutTweaksPage.js:753
+#: src/settings/menuSettings/layoutTweaksPage.js:907
+msgid "Extra Shortcuts"
+msgstr "Dodatkowe skróty"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:79
+msgid "Vertical Separator"
+msgstr "Separator pionowy"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:88
+msgid "Mouse Click"
+msgstr "Kliknięcie myszą"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:89
+msgid "Mouse Hover"
+msgstr "Najechanie myszą"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:92
+msgid "Category Activation"
+msgstr "Aktywacja kategorii"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:115
+msgid "Round"
+msgstr "Okrągły"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:116
+msgid "Square"
+msgstr "Kwadratowy"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:118
+msgid "Avatar Shape"
+msgstr "Kształt awatara"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:134
+#: src/settings/menuSettings/layoutTweaksPage.js:476
+#: src/settings/menuSettings/layoutTweaksPage.js:952
+msgid "Bottom"
+msgstr "Na dole"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:135
+#: src/settings/menuSettings/layoutTweaksPage.js:448
+#: src/settings/menuSettings/layoutTweaksPage.js:477
+#: src/settings/menuSettings/layoutTweaksPage.js:953
+msgid "Top"
+msgstr "Na górze"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:138
+#: src/settings/menuSettings/layoutTweaksPage.js:480
+msgid "Searchbar Location"
+msgstr "Położenie paska wyszukiwania"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:159
+msgid "Flip Layout Horizontally"
+msgstr "Odbicie układu w poziomie"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:168
+msgid "Show User Avatar"
+msgstr "Wyświetlanie awatara użytkownika"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:212
+#: src/settings/menuSettings/layoutTweaksPage.js:276
+#: src/settings/menuSettings/layoutTweaksPage.js:577
+#: src/settings/menuSettings/layoutTweaksPage.js:601
+#: src/settings/menuSettings/layoutTweaksPage.js:628
+#: src/settings/menuSettings/layoutTweaksPage.js:736
+#: src/settings/menuSettings/layoutTweaksPage.js:823
+#: src/settings/menuSettings/layoutTweaksPage.js:849
+msgid "Default View"
+msgstr "Widok domyślny"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:239
+#: src/settings/menuSettings/layoutTweaksPage.js:345
+msgid "Show Frequent Apps"
+msgstr "Wyświetlanie często używanych programów"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:265
+msgid "Merge Top and Bottom Panels"
+msgstr "Połączenie górnego i dolnego panelu"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:303
+#: src/settings/menuSettings/layoutTweaksPage.js:876
+msgid "Max Frequent Apps"
+msgstr "Maksymalna liczba często używanych programów"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:326
+msgid "Show Apps Grid"
+msgstr "Wyświetlanie siatki programów"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:359
+msgid "Show Pinned Apps"
+msgstr "Wyświetlanie przypiętych programów"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:385
+msgid "Activate on Hover"
+msgstr "Aktywacja po najechaniu"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:435
+msgid "Enable Activities Overview Shortcut"
+msgstr "Włączenie skrótu podglądu aktywności"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:449
+msgid "Centered"
+msgstr "Wyśrodkowane"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:451
+msgid "Position"
+msgstr "Pozycja"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:462
+#: src/settings/menuSettings/layoutTweaksPage.js:639
+msgid "List"
+msgstr "Lista"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:463
+#: src/settings/menuSettings/layoutTweaksPage.js:640
+msgid "Grid"
+msgstr "Siatka"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:465
+#: src/settings/menuSettings/layoutTweaksPage.js:642
+msgid "Search Results Display Style"
+msgstr "Styl wyświetlania wyników wyszukiwania"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:510
+msgid "Width"
+msgstr "Szerokość"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:533
+#: src/settings/menuSettings/visualSettings.js:39
+msgid "Height"
+msgstr "Wysokość"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:541
+msgid "Static Height"
+msgstr "Stała wysokość"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:562
+#: src/settings/menuSettings/themePage.js:197
+msgid "Font Size"
+msgstr "Rozmiar czcionki"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:573
+msgid "Default"
+msgstr "Domyślne"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:588
+msgid "Show Configure Runner Button"
+msgstr "Wyświetlanie przycisku konfiguracji menu uruchamiania"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:656
+msgid "Position on Monitor"
+msgstr "Pozycja na monitorze"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:718
+#: src/settings/menuSettings/layoutTweaksPage.js:993
+msgid "Extra Shortcuts Panel Width"
+msgstr "Szerokość panelu dodatkowych skrótów"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:765
+#: src/settings/menuSettings/layoutTweaksPage.js:918
+msgid "External Devices"
+msgstr "Urządzenia zewnętrzne"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:810
+msgid "Nothing Yet!"
+msgstr "Jeszcze nic tu nie ma!"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:820
+#: src/settings/menuSettings/layoutTweaksPage.js:844
+#: src/settings/menuSettings/layoutTweaksPage.js:886
+msgid "Categories List"
+msgstr "Lista kategorii"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:847
+msgid "Pinned and Frequent Apps"
+msgstr "Przypięte i często używane programy"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:877
+msgid "0 = unlimited"
+msgstr "0 = bez limitu"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:890
+msgid "'All Apps' Button Action"
+msgstr "Działanie przycisku 'Wszystkie programy'"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:940
+msgid "Category Quick Links"
+msgstr "Szybkie łącza kategorii"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:941
+msgid ""
+"Display a category on the default menu view. Category must be enabled in "
+"ArcMenu Settings -> Menu -> Extra Categories section."
+msgstr ""
+"Wyświetl kategorię w domyślnym widoku menu. Kategoria musi być włączona w "
+"sekcji Ustawienia menu -> Menu -> Dodatkowe kategorie."
+
+#: src/settings/menuSettings/layoutTweaksPage.js:955
+msgid "Quick Links Location"
+msgstr "Lokalizacja szybkich łączy"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:1017
+msgid "Enable Weather Widget"
+msgstr "Włączenie widżetu pogody"
+
+#: src/settings/menuSettings/layoutTweaksPage.js:1031
+msgid "Enable Clock Widget"
+msgstr "Włączenie widżetu zegara"
+
+#: src/settings/menuSettings/layoutsPage.js:24
+msgid "Current Menu Layout"
+msgstr "Bieżący układ menu"
+
+#: src/settings/menuSettings/layoutsPage.js:37
+msgid "Choose a new menu layout?"
+msgstr "Wybrać nowy układ menu?"
+
+#: src/settings/menuSettings/layoutsPage.js:45
+#, javascript-format
+msgid "%s Menu Layouts"
+msgstr "Układy menu %s"
+
+#: src/settings/menuSettings/listOtherPage.js:34
+msgid "Actions will be hidden from ArcMenu if not available on your system."
+msgstr "Akcje będą ukryte w menu, jeśli nie będą dostępne w systemie."
+
+#: src/settings/menuSettings/listOtherPage.js:41
+#: src/settings/menuSettings/visualSettings.js:87
+msgid "Off"
+msgstr "Wyłączone"
+
+#: src/settings/menuSettings/listOtherPage.js:42
+msgid "Power Buttons"
+msgstr "Przyciski zasilania"
+
+#: src/settings/menuSettings/listOtherPage.js:43
+msgid "Power Menu"
+msgstr "Menu zasilania"
+
+#: src/settings/menuSettings/listOtherPage.js:45
+msgid "Override Display Style"
+msgstr "Nadpisanie stylu wyświetlania"
+
+#: src/settings/menuSettings/listPinnedPage.js:75
+#: src/settings/menuSettings/listPinnedPage.js:78
+#: src/settings/menuSettings/listPinnedPage.js:84
+#: src/settings/menuSettings/listPinnedPage.js:89
+msgid "Add More Apps"
+msgstr "Dodaj więcej programów"
+
+#: src/settings/menuSettings/listPinnedPage.js:81
+msgid "Add Default User Directories"
+msgstr "Dodaj domyślne katalogi użytkownika"
+
+#: src/settings/menuSettings/listPinnedPage.js:87
+msgid "Add More Shortcuts"
+msgstr "Dodaj więcej skrótów"
+
+#: src/settings/menuSettings/listPinnedPage.js:153
+msgid "Add Custom Shortcut"
+msgstr "Dodaj własny skrót"
+
+#: src/settings/menuSettings/listPinnedPage.js:243
+msgid "Invalid Shortcut"
+msgstr "Nieprawidłowy skrót"
+
+#: src/settings/menuSettings/listPinnedPage.js:335
+msgid "Add to your Pinned Apps"
+msgstr "Dodawanie do przypiętych programów"
+
+#: src/settings/menuSettings/listPinnedPage.js:337
+msgid "Add to your Extra Shortcuts"
+msgstr "Dodawanie do dodatkowych skrótów"
+
+#: src/settings/menuSettings/listPinnedPage.js:339
+msgid "Select Application Shortcuts"
+msgstr "Wybierz skróty programów"
+
+#: src/settings/menuSettings/listPinnedPage.js:341
+msgid "Select Directory Shortcuts"
+msgstr "Wybierz skróty katalogów"
+
+#: src/settings/menuSettings/listPinnedPage.js:343
+msgid "Add to the Context Menu"
+msgstr "Dodawanie do menu kontekstowego"
+
+#: src/settings/menuSettings/listPinnedPage.js:355
+#: src/settings/menuSettings/listPinnedPage.js:366
+#: src/settings/menuSettings/listPinnedPage.js:389
+#: src/settings/menuSettings/listPinnedPage.js:394
+msgid "Separator"
+msgstr "Separator"
+
+#: src/settings/menuSettings/listPinnedPage.js:356
+#: src/settings/menuSettings/listPinnedPage.js:367
+msgid "Spacer"
+msgstr "Odstęp"
+
+#: src/settings/menuSettings/listPinnedPage.js:362
+msgid "Run Command..."
+msgstr "Uruchom polecenie..."
+
+#: src/settings/menuSettings/listPinnedPage.js:365
+msgid "Show All Apps"
+msgstr "Wyświetlanie wszystkich programów"
+
+#: src/settings/menuSettings/listPinnedPage.js:374
+msgid "Menu Settings"
+msgstr "Ustawienia menu"
+
+#: src/settings/menuSettings/listPinnedPage.js:376
+msgid "Menu Theming"
+msgstr "Motywy menu"
+
+#: src/settings/menuSettings/listPinnedPage.js:378
+msgid "Change Menu Layout"
+msgstr "Zmiana układu menu"
+
+#: src/settings/menuSettings/listPinnedPage.js:380
+msgid "Menu Button Settings"
+msgstr "Ustawienia przycisku menu"
+
+#: src/settings/menuSettings/listPinnedPage.js:383
+msgid "Panel Extension Settings"
+msgstr "Ustawienia rozszerzenia panelu"
+
+#: src/settings/menuSettings/listPinnedPage.js:412
+msgid "Documents"
+msgstr "Dokumenty"
+
+#: src/settings/menuSettings/listPinnedPage.js:414
+msgid "Downloads"
+msgstr "Pobrane"
+
+#: src/settings/menuSettings/listPinnedPage.js:416
+msgid "Music"
+msgstr "Muzyka"
+
+#: src/settings/menuSettings/listPinnedPage.js:417
+msgid "Pictures"
+msgstr "Obrazy"
+
+#: src/settings/menuSettings/listPinnedPage.js:418
+msgid "Videos"
+msgstr "Wideo"
+
+#: src/settings/menuSettings/listPinnedPage.js:421
+msgid "Recent"
+msgstr "Ostatnie"
+
+#: src/settings/menuSettings/listPinnedPage.js:448
+msgid "Dash to Panel or App Icons Taskbar"
+msgstr "Dash to Panel lub App Icons Taskbar"
+
+#: src/settings/menuSettings/listPinnedPage.js:529
+#, javascript-format
+msgid "%s has been added"
+msgstr "Dodano %s"
+
+#: src/settings/menuSettings/listPinnedPage.js:540
+#, javascript-format
+msgid "%s has been removed"
+msgstr "Usunięto %s"
+
+#: src/settings/menuSettings/listPinnedPage.js:564
+msgid "Add a Custom Shortcut"
+msgstr "Dodawanie własnego skrótu"
+
+#: src/settings/menuSettings/listPinnedPage.js:574
+msgid "Edit Pinned App"
+msgstr "Edycja przypiętego programu"
+
+#: src/settings/menuSettings/listPinnedPage.js:576
+msgid "Edit Shortcut"
+msgstr "Edycja skrótu"
+
+#: src/settings/menuSettings/listPinnedPage.js:580
+msgid "Add"
+msgstr "Dodaj"
+
+#: src/settings/menuSettings/listPinnedPage.js:588
+msgid "Title"
+msgstr "Tytuł"
+
+#: src/settings/menuSettings/listPinnedPage.js:616
+msgid "Clear Icon"
+msgstr "Wyczyść ikonę"
+
+#: src/settings/menuSettings/listPinnedPage.js:633
+msgid "Command"
+msgstr "Polecenie"
+
+#: src/settings/menuSettings/listPinnedPage.js:633
+msgid "Directory"
+msgstr "Katalog"
+
+#: src/settings/menuSettings/searchOptionsPage.js:27
+msgid "Hide Search Bar"
+msgstr "Ukrywanie paska wyszukiwania"
+
+#: src/settings/menuSettings/searchOptionsPage.js:28
+msgid "The search bar hides when empty and appears when typing."
+msgstr ""
+"Pasek wyszukiwania jest ukryty, gdy jest pusty, i pojawia się podczas "
+"pisania."
+
+#: src/settings/menuSettings/searchOptionsPage.js:42
+msgid "Show Search Result Descriptions"
+msgstr "Wyświetlanie opisów wyników wyszukiwania"
+
+#: src/settings/menuSettings/searchOptionsPage.js:57
+msgid "Highlight search result terms"
+msgstr "Wyróżnianie terminów w wynikach wyszukiwania"
+
+#: src/settings/menuSettings/searchOptionsPage.js:76
+msgid "Max Search Results"
+msgstr "Maksymalna liczba wyników wyszukiwania"
+
+#: src/settings/menuSettings/searchOptionsPage.js:120
+msgid "Search Box Border Radius"
+msgstr "Promień obramowania pola wyszukiwania"
+
+#: src/settings/menuSettings/searchOptionsPage.js:134
+msgid "Extra Search Providers"
+msgstr "Dodatkowi dostawcy wyszukiwania"
+
+#: src/settings/menuSettings/searchOptionsPage.js:145
+msgid "Search for open windows across all workspaces"
+msgstr "Wyszukiwanie otwartych okien we wszystkich obszarach roboczych"
+
+#: src/settings/menuSettings/searchOptionsPage.js:159
+msgid "Search for recent files"
+msgstr "Wyszukiwanie ostatnich plików"
+
+#: src/settings/menuSettings/themePage.js:39
+msgid "Override Theme"
+msgstr "Nadpisanie motywu"
+
+#: src/settings/menuSettings/themePage.js:47
+#: src/settings/menuSettings/themingDialog.js:67
+#: src/settings/menuSettings/themingDialog.js:75
+#: src/settings/menuSettings/themingDialog.js:141
+msgid "Menu Themes"
+msgstr "Motywy menu"
+
+#: src/settings/menuSettings/themePage.js:119
+msgid "Current Theme"
+msgstr "Obecny motyw"
+
+#: src/settings/menuSettings/themePage.js:147
+msgid "Save as Theme"
+msgstr "Zapisz jako motyw"
+
+#: src/settings/menuSettings/themePage.js:177
+msgid "Menu Styling"
+msgstr "Stylizacja menu"
+
+#: src/settings/menuSettings/themePage.js:200
+msgid "Separator Color"
+msgstr "Kolor separatora"
+
+#: src/settings/menuSettings/themePage.js:204
+msgid "Menu Items Styling"
+msgstr "Stylizacja elementów menu"
+
+#: src/settings/menuSettings/themingDialog.js:15
+msgid "Save Theme As..."
+msgstr "Zapisz motyw jako..."
+
+#: src/settings/menuSettings/themingDialog.js:27
+msgid "Theme Name"
+msgstr "Nazwa motywu"
+
+#: src/settings/menuSettings/themingDialog.js:44
+msgid "Save Theme"
+msgstr "Zapisz motyw"
+
+#: src/settings/menuSettings/themingDialog.js:60
+msgid "Manage Themes"
+msgstr "Zarządzanie motywami"
+
+#: src/settings/menuSettings/themingDialog.js:322
+msgid "Save Themes"
+msgstr "Zapisz motywy"
+
+#: src/settings/menuSettings/themingDialog.js:324
+msgid "Load Themes"
+msgstr "Wczytaj motywy"
+
+#: src/settings/menuSettings/themingDialog.js:377
+#, javascript-format
+msgid "%s has been selected"
+msgstr "Wybrano %s"
+
+#: src/settings/menuSettings/themingDialog.js:389
+#, javascript-format
+msgid "%s has been unselected"
+msgstr "Odznaczono %s"
+
+#: src/settings/menuSettings/visualSettings.js:30
+msgid "Menu Size"
+msgstr "Rozmiar menu"
+
+#: src/settings/menuSettings/visualSettings.js:50
+msgid "Left-Panel Width"
+msgstr "Szerokość lewego panelu"
+
+#: src/settings/menuSettings/visualSettings.js:51
+#: src/settings/menuSettings/visualSettings.js:63
+msgid "Traditional Layouts"
+msgstr "Tradycyjne układy"
+
+#: src/settings/menuSettings/visualSettings.js:62
+msgid "Right-Panel Width"
+msgstr "Szerokość prawego panelu"
+
+#: src/settings/menuSettings/visualSettings.js:74
+msgid "Width Offset"
+msgstr "Przesunięcie szerokości"
+
+#: src/settings/menuSettings/visualSettings.js:75
+msgid "Non-Traditional Layouts"
+msgstr "Nietradycyjne układy"
+
+#: src/settings/menuSettings/visualSettings.js:82
+msgid "Menu Location"
+msgstr "Lokalizacja menu"
+
+#: src/settings/menuSettings/visualSettings.js:88
+msgid "Top Centered"
+msgstr "Na górze, wyśrodkowane"
+
+#: src/settings/menuSettings/visualSettings.js:89
+msgid "Top Left"
+msgstr "Na górze po lewej"
+
+#: src/settings/menuSettings/visualSettings.js:90
+msgid "Top Right"
+msgstr "Na górze po prawej"
+
+#: src/settings/menuSettings/visualSettings.js:91
+msgid "Bottom Centered"
+msgstr "Na dole, wyśrodkowane"
+
+#: src/settings/menuSettings/visualSettings.js:92
+msgid "Bottom Left"
+msgstr "Na dole po lewej"
+
+#: src/settings/menuSettings/visualSettings.js:93
+msgid "Bottom Right"
+msgstr "Na dole po prawej"
+
+#: src/settings/menuSettings/visualSettings.js:94
+msgid "Left Centered"
+msgstr "Po lewej, wyśrodkowane"
+
+#: src/settings/menuSettings/visualSettings.js:95
+msgid "Right Centered"
+msgstr "Po prawej, wyśrodkowane"
+
+#: src/settings/menuSettings/visualSettings.js:96
+msgid "Monitor Centered"
+msgstr "Wyśrodkowane na monitorze"
+
+#: src/settings/menuSettings/visualSettings.js:98
+msgid "Override Menu Location"
+msgstr "Nadpisanie lokalizacji menu"
+
+#: src/settings/menuSettings/visualSettings.js:129
+msgid "Override Menu Rise"
+msgstr "Nadpisanie uniesienia menu"
+
+#: src/settings/menuSettings/visualSettings.js:130
+msgid "Menu Distance from Panel and Screen Edge"
+msgstr "Odległość menu od panelu i krawędzi ekranu"
+
+#: src/settings/menuSettings/visualSettings.js:144
+msgid "Override Menu Item Icon Sizes"
+msgstr "Nadpisywanie rozmiaru ikony elementów menu"
+
+#: src/settings/menuSettings/visualSettings.js:149
+#: src/settings/menuSettings/visualSettings.js:318
+msgid "Small"
+msgstr "Małe"
+
+#: src/settings/menuSettings/visualSettings.js:150
+#: src/settings/menuSettings/visualSettings.js:319
+msgid "Medium"
+msgstr "Średnie"
+
+#: src/settings/menuSettings/visualSettings.js:151
+#: src/settings/menuSettings/visualSettings.js:320
+msgid "Large"
+msgstr "Duże"
+
+#: src/settings/menuSettings/visualSettings.js:152
+#: src/settings/menuSettings/visualSettings.js:321
+msgid "Extra Large"
+msgstr "Bardzo duże"
+
+#: src/settings/menuSettings/visualSettings.js:153
+msgid "Small Wide"
+msgstr "Wąskie"
+
+#: src/settings/menuSettings/visualSettings.js:154
+msgid "Medium Wide"
+msgstr "Szerokie"
+
+#: src/settings/menuSettings/visualSettings.js:155
+msgid "Large Wide"
+msgstr "Bardzo szerokie"
+
+#: src/settings/menuSettings/visualSettings.js:182
+msgid "Grid Menu Items"
+msgstr "Elementy menu w siatce"
+
+#: src/settings/menuSettings/visualSettings.js:183
+msgid "Menu items displayed in grid style"
+msgstr "Elementy menu wyświetlane na siatce"
+
+#: src/settings/menuSettings/visualSettings.js:220
+#: src/settings/menuSettings/visualSettings.js:367
+msgid "Presets"
+msgstr "Wstępne ustawienia"
+
+#: src/settings/menuSettings/visualSettings.js:227
+msgid "Grid Icon Size"
+msgstr "Rozmiar ikony na siatce"
+
+#: src/settings/menuSettings/visualSettings.js:228
+msgid "Width, Height, Icon Size"
+msgstr "Szerokość, wysokość, rozmiar ikony"
+
+#: src/settings/menuSettings/visualSettings.js:266
+msgid "Applications"
+msgstr "Programy"
+
+#: src/settings/menuSettings/visualSettings.js:267
+msgid "Applications, pinned apps, and search results"
+msgstr "Aplikacje, przypięte aplikacje, wyniki wyszukiwania"
+
+#: src/settings/menuSettings/visualSettings.js:274
+msgid "Menu items found in side panels on various layouts"
+msgstr "Elementy menu znalezione w bocznym panelu na różnych układach"
+
+#: src/settings/menuSettings/visualSettings.js:286
+msgid "Buttons"
+msgstr "Przyciski"
+
+#: src/settings/menuSettings/visualSettings.js:292
+msgid "Miscellaneous"
+msgstr "Różne"
+
+#: src/settings/menuSettings/visualSettings.js:293
+msgid "Avatar, search icons, navigation icons"
+msgstr "Awatar, wyszukiwanie, ikony nawigacji"
+
+#: src/settings/menuSettings/visualSettings.js:393
+msgid "Hide Icon"
+msgstr "Ukryj ikonę"
 
 #. TRANSLATORS: This will display as "ProjectName v21 Released!" as an example.
-#: updateNotifier.js:58
+#: src/updateNotifier.js:70
 #, javascript-format
 msgid "%s v%s Released!"
-msgstr "Wydano %s v%s!"
+msgstr "Wydano %s w wersji %s!"
 
-#: updateNotifier.js:69
+#: src/updateNotifier.js:73
+msgid "Check out what's new."
+msgstr "Sprawdź, co nowego."
+
+#: src/updateNotifier.js:90
 msgid "What's new?"
 msgstr "Co nowego?"
 
-#: updateNotifier.js:70
+#: src/updateNotifier.js:91
 msgid "Dismiss"
 msgstr "Odrzuć"

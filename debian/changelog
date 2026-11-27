@@ -1,56 +1,72 @@
-gnome-shell-extension-arc-menu (65.Policorp-10) stable; urgency=medium
+gnome-shell-extension-arc-menu (70.0-1) unstable; urgency=medium
 
-  * Add patch 0008-malcontent-support.patch
+  * New upstream release
+    - Supports gnome-shell 51 (Closes: #1148597)
 
- -- Edson Juliano Drosdeck <edson@policorp.com.br>  Mon, 23 Mar 2026 10:11:01 -0400
+ -- Jonathan Carter <jcc@debian.org>  Mon, 26 Oct 2026 10:07:43 +0200
 
-gnome-shell-extension-arc-menu (65.Policorp-9) stable; urgency=medium
+gnome-shell-extension-arc-menu (69.2-1) unstable; urgency=medium
 
-  * alterado icone de novo aplicativo
+  * New upstream release 
 
- -- Edson Juliano Drosdeck <edson@policorp.com.br>  Wed, 13 Aug 2025 17:36:58 +0000
+ -- Jonathan Carter <jcc@debian.org>  Wed, 10 Jun 2026 12:31:09 +0200
 
-gnome-shell-extension-arc-menu (65.Policorp-8) stable; urgency=medium
+gnome-shell-extension-arc-menu (69.0-1) unstable; urgency=medium
 
-  * Add translations
+  * New upstream release
+  * Re-add Standards-Version (Closes: #1125874)
+  * Fix translations (Closes: #1119310)
 
- -- Lucas Salles <lucas.salles@policorp.com.br>  Wed, 19 Mar 2025 13:07:04 -0400
+ -- Jonathan Carter <jcc@debian.org>  Mon, 16 Mar 2026 18:26:53 +0200
 
-gnome-shell-extension-arc-menu (65.Policorp-7) stable; urgency=medium
+gnome-shell-extension-arc-menu (68.0-1) unstable; urgency=medium
 
-  * desabilitando o update-notifier e add false para pinned-apps
+  * New upstream release
+  * Remove Rules-Requires-Root (no longer needed)
+  * New build-dependency: libglib2.0-dev
+  * Update install file
 
- -- Lucas Salles <lucas.salles@policorp.com.br>  Wed, 12 Mar 2025 10:33:06 -0400
+ -- Jonathan Carter <jcc@debian.org>  Mon, 05 Jan 2026 11:04:16 +0200
 
-gnome-shell-extension-arc-menu (65.Policorp-6) stable; urgency=medium
+gnome-shell-extension-arc-menu (67.2-1) unstable; urgency=medium
 
-  * Add patch da versão anterior
+  * New upstream release
 
- -- Lucas Salles <lucas.salles@policorp.com.br>  Tue, 11 Mar 2025 12:03:26 -0300
+ -- Jonathan Carter <jcc@debian.org>  Thu, 23 Oct 2025 11:21:09 +0200
 
-gnome-shell-extension-arc-menu (65.Policorp-5) stable; urgency=medium
+gnome-shell-extension-arc-menu (67.1-1) unstable; urgency=medium
 
-  * Subindo versao para ser maior que o debian
+  * New upstream release
+  * Update standards version to 4.7.2
+  * Update install list for new files layout
 
- -- Lucas Salles <lucas.salles@policorp.com.br>  Tue, 11 Feb 2025 16:05:41 -0400
+ -- Jonathan Carter <jcc@debian.org>  Tue, 16 Sep 2025 12:29:18 +0200
 
-gnome-shell-extension-arc-menu (63.Policorp-4) stable; urgency=medium
+gnome-shell-extension-arc-menu (66-1) unstable; urgency=medium
 
-  * Add icone Policorp
+  * New upstream release 
 
- -- Lucas Salles <lucas.salles@policorp.com.br>  Fri, 24 Jan 2025 14:54:01 -0300
+ -- Jonathan Carter <jcc@debian.org>  Tue, 12 Aug 2025 20:37:19 +0200
 
-gnome-shell-extension-arc-menu (63.Policorp-3) stable; urgency=medium
+gnome-shell-extension-arc-menu (65-2) unstable; urgency=medium
 
-  * incrementado changelog
+  * Team upload
+  * Automatically update supported GNOME Shell versions by parsing metadata.json
 
- -- Lucas Salles <lucas.salles@policorp.com.br>  Thu, 23 Jan 2025 16:27:49 -0300
+ -- Jeremy Bícha <jbicha@ubuntu.com>  Thu, 10 Apr 2025 19:07:53 -0400
 
-gnome-shell-extension-arc-menu (63.Policorp-2) stable; urgency=medium
+gnome-shell-extension-arc-menu (65-1) unstable; urgency=medium
 
-  * Add versão Policorp
+  * New upstream release
 
- -- Lucas Salles <lucas.salles@policorp.com.br>  Thu, 16 Jan 2025 14:06:27 -0400
+ -- Jonathan Carter <jcc@debian.org>  Wed, 12 Mar 2025 16:20:44 +0200
+
+gnome-shell-extension-arc-menu (64-1) unstable; urgency=medium
+
+  * New upstream release
+  * Update gnome-shell dependency to include version 48
+
+ -- Jonathan Carter <jcc@debian.org>  Mon, 03 Feb 2025 11:13:23 +0200
 
 gnome-shell-extension-arc-menu (63-2) unstable; urgency=medium
 
@@ -99,14 +115,14 @@ gnome-shell-extension-arc-menu (56-1~exp1) experimental; urgency=medium
 
   * New upstream release
   * Update standards version to 4.7.0
-  * Update dependencies to allow for gnome-shell version 46 
+  * Update dependencies to allow for gnome-shell version 46
   * Update debian/watch file for new version of GitLab
 
  -- Jonathan Carter <jcc@debian.org>  Wed, 24 Apr 2024 11:16:10 +0200
 
 gnome-shell-extension-arc-menu (55-1) unstable; urgency=medium
 
-  * New upstream release 
+  * New upstream release
 
  -- Jonathan Carter <jcc@debian.org>  Mon, 04 Mar 2024 19:44:08 +0200
 
