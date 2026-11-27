@@ -20,10 +20,3 @@ Index: gnome-shell-extension-arc-menu/schemas/org.gnome.shell.extensions.arcmenu
        <summary>Size of the menu buton icon.</summary>
      </key>
      <key type="i" name="menu-button-padding">
-@@ -854,4 +854,4 @@
-       <summary>Handles which page to open in ArcMenu Settings</summary>
-     </key>
-   </schema>
--</schemalist>
-\ No newline at end of file
-+</schemalist>
