@@ -1,3 +1,9 @@
+gnome-shell-extension-arc-menu (70.Policorp-1) unstable; urgency=medium
+
+  * New upstream release (Policorp)
+
+ -- Edson Juliano Drosdeck <edson@policorp.com.br>  Fri, 27 Nov 2026 14:24:51 +0000
+
 gnome-shell-extension-arc-menu (70.0-1) unstable; urgency=medium
 
   * New upstream release
