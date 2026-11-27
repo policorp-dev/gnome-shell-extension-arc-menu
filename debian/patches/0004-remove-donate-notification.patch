@@ -1,0 +1,12 @@
+Index: gnome-shell-extension-arc-menu/src/updateNotifier.js
+===================================================================
+--- gnome-shell-extension-arc-menu.orig/src/updateNotifier.js
++++ gnome-shell-extension-arc-menu/src/updateNotifier.js
+@@ -67,6 +67,7 @@ export class UpdateNotification {
+         const isMinorRelease = this._isMinorRelease();
+ 
+         /* TRANSLATORS: This will display as "ProjectName v21 Released!" as an example.*/
++	return; //desabilita a noti
+         const title = _('%s v%s Released!').format(PROJECT_NAME, this._versionName);
+         let body;
+         if (isMinorRelease)
