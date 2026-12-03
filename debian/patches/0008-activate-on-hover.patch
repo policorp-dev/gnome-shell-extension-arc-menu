@@ -1,0 +1,13 @@
+Index: gnome-shell-extension-arc-menu/schemas/org.gnome.shell.extensions.arcmenu.gschema.xml
+===================================================================
+--- gnome-shell-extension-arc-menu.orig/schemas/org.gnome.shell.extensions.arcmenu.gschema.xml
++++ gnome-shell-extension-arc-menu/schemas/org.gnome.shell.extensions.arcmenu.gschema.xml
+@@ -348,7 +348,7 @@
+       <summary>Show hidden recent files</summary>
+     </key>
+     <key type="b" name="activate-on-hover">
+-      <default>false</default>
++      <default>true</default>
+       <summary>Activate Categories on Hover</summary>
+     </key>
+     <key type="b" name="show-recently-installed-apps">
