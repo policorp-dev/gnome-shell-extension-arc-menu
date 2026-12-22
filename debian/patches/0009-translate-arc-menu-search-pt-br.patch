@@ -1,0 +1,23 @@
+Index: gnome-shell-extension-arc-menu/po/pt_BR.po
+===================================================================
+--- gnome-shell-extension-arc-menu.orig/po/pt_BR.po
++++ gnome-shell-extension-arc-menu/po/pt_BR.po
+@@ -965,6 +965,18 @@ msgstr "Nova tecla de atalho"
+ msgid "No results."
+ msgstr "Sem resultados."
+ 
++#: src/search.js:484
++msgid "Try a different search"
++msgstr "Tente outra pesquisa"
++
++#: src/search.js:794
++msgid "No Results Found"
++msgstr "Nenhum resultado encontrado"
++
++#: src/search.js:794
++msgid "Searching"
++msgstr "Procurando…"
++
+ #: settings/Menu/VisualSettings.js:98 settings/Menu/VisualSettings.js:184
+ msgid "Non-Traditional Layouts"
+ msgstr "Layouts não padrão"
