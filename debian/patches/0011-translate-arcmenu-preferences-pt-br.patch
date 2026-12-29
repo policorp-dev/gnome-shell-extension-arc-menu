@@ -1,0 +1,1040 @@
+Index: gnome-shell-extension-arc-menu/po/arcmenu.pot
+===================================================================
+--- gnome-shell-extension-arc-menu.orig/po/arcmenu.pot
++++ gnome-shell-extension-arc-menu/po/arcmenu.pot
+@@ -549,6 +549,10 @@ msgstr ""
+ msgid "What's New"
+ msgstr ""
+ 
++#: src/settings/aboutPage.js:105
++msgid "Failed to load 'What's New' content."
++msgstr ""
++
+ #: src/settings/aboutPage.js:139
+ msgid "Message Tray Update Notification"
+ msgstr ""
+@@ -622,10 +626,39 @@ msgstr ""
+ msgid "Brought to you by"
+ msgstr ""
+ 
++#: src/settings/aboutPage.js:272
++msgid "ArcMenu maintainer and developer"
++msgstr ""
++
++#: src/settings/aboutPage.js:274
++msgid "ArcMenu founder, maintainer, and digital art designer"
++msgstr ""
++
++#: src/settings/aboutPage.js:276
++msgid "Developer"
++msgstr ""
++
+ #: src/settings/aboutPage.js:280
+ msgid "History"
+ msgstr ""
+ 
++#: src/settings/aboutPage.js:284
++msgid ""
++"<span size=\"small\">ArcMenu was first released in 2017 by Andy C. The "
++"original ArcMenu project can be found <a href=\"https://gitlab.com/LinxGem33/"
++"Arc-Menu\">here</a>.\n"
++"\n"
++"In 2017, ArcMenu started as a fork of the Zorin menu extension by <a "
++"href=\"https://zorin.com/os/Zorin\">Zorin OS</a>. As it's own separate "
++"project, ArcMenu rapidly began developing innovative features and quickly "
++"diverged away from Zorin menu thanks to the works of <a href=\"https://"
++"gitlab.com/LinxGem33\">Andy C</a>, <a href=\"https://gitlab.com/"
++"AndrewZaech\">Andrew Zaech</a>, <a href=\"https://github.com/"
++"lexruee\">Alexander Rüedlinger</a>, and other contributors. ArcMenu has been "
++"rewritten from the ground up since it's inception and has it's own separate, "
++"original, and unique code base, unrelated to that of Zorin menu.</span>"
++msgstr ""
++
+ #: src/settings/aboutPage.js:298
+ msgid "Contributions by"
+ msgstr ""
+@@ -642,6 +675,14 @@ msgstr ""
+ msgid "Artwork by"
+ msgstr ""
+ 
++#: src/settings/aboutPage.js:310
++msgid "ArcMenu logo and other ArcMenu icon assets"
++msgstr ""
++
++#: src/settings/aboutPage.js:312
++msgid "Modification and creation of some ArcMenu icon assets"
++msgstr ""
++
+ #: src/settings/aboutPage.js:315 src/settings/aboutPage.js:316
+ msgid "Legal"
+ msgstr ""
+Index: gnome-shell-extension-arc-menu/po/pt_BR.po
+===================================================================
+--- gnome-shell-extension-arc-menu.orig/po/pt_BR.po
++++ gnome-shell-extension-arc-menu/po/pt_BR.po
+@@ -25,7 +25,7 @@ msgstr ""
+ #: settings/Menu/LayoutTweaksPage.js:512 settings/MenuButtonPage.js:104
+ #, javascript-format
+ msgid "%d Default Theme Value"
+-msgstr "%d valor de tema default"
++msgstr "%d usa o valor padrão do tema"
+ 
+ #: settings/Menu/LayoutsPage.js:99 settings/SettingsUtils.js:12
+ #, javascript-format
+@@ -40,7 +40,7 @@ msgstr "Layouts de menu %s"
+ #: settings/Menu/ListPinnedPage.js:505
+ #, javascript-format
+ msgid "%s has been added"
+-msgstr "%s for adicionado"
++msgstr "%s foi adicionado"
+ 
+ #: settings/Menu/ListPinnedPage.js:517
+ #, javascript-format
+@@ -55,7 +55,7 @@ msgstr "%s foi selecionado"
+ #: settings/Menu/ThemingDialog.js:363
+ #, javascript-format
+ msgid "%s has been unselected"
+-msgstr "%s foi deselecionado"
++msgstr "%s foi desmarcado"
+ 
+ #: gnome43/searchProviders/openWindows.js:39 searchProviders/openWindows.js:39
+ #, javascript-format
+@@ -77,8 +77,7 @@ msgstr "Sobre"
+ 
+ #: settings/Menu/ListOtherPage.js:34
+ msgid "Actions will be hidden from ArcMenu if not available on your system."
+-msgstr ""
+-"Ações que não estejam disponíveis no sistema ficaram ocultas no ArcMenu"
++msgstr "As ações indisponíveis no sistema ficarão ocultas no ArcMenu."
+ 
+ #: settings/Menu/LayoutTweaksPage.js:350
+ msgid "Activate on Hover"
+@@ -142,7 +141,7 @@ msgstr "Ajusta configurações visuais m
+ #: settings/Menu/SubPage.js:60 settings/MenuButtonPage.js:37
+ #, javascript-format
+ msgid "All %s settings will be reset to the default value."
+-msgstr "Todas as configurações de %s vão ser redefinidas."
++msgstr "Todas as configurações de %s serão restauradas para os valores padrão."
+ 
+ #: constants.js:81 menuWidgets.js:1273 menulayouts/az.js:63
+ #: menulayouts/az.js:70 menulayouts/eleven.js:54 menulayouts/eleven.js:61
+@@ -184,7 +183,7 @@ msgstr "Categorias de aplicação"
+ 
+ #: settings/AboutPage.js:12
+ msgid "Application Menu Extension for GNOME"
+-msgstr "Um menu dinâmico, tradicional e moderno para o GNOME"
++msgstr "Extensão de menu de aplicativos para o GNOME"
+ 
+ #: menulayouts/plasma.js:265 menulayouts/windows.js:264
+ #: settings/MenuPage.js:121
+@@ -402,7 +401,7 @@ msgstr "Criar atalho na área de trabalh
+ 
+ #: settings/AboutPage.js:185
+ msgid "Credits"
+-msgstr ""
++msgstr "Créditos"
+ 
+ #: settings/GeneralPage.js:294
+ msgid "Ctrl"
+@@ -442,7 +441,7 @@ msgstr "Extensão Dash to Panel ou App I
+ 
+ #: settings/GeneralPage.js:96
+ msgid "Dash to Panel or App Icons Taskbar extension required"
+-msgstr "Necessário ativar a extensão Dash to Panel"
++msgstr "É necessário ter a extensão Dash to Panel ou App Icons Taskbar"
+ 
+ #: settings/Menu/LayoutTweaksPage.js:543 settings/Menu/LayoutTweaksPage.js:578
+ #: settings/Menu/LayoutTweaksPage.js:659 settings/Menu/LayoutTweaksPage.js:753
+@@ -500,7 +499,7 @@ msgstr "Exibir ArcMenu em todos os pain�
+ 
+ #: settings/MenuButtonPage.js:64
+ msgid "Display Style"
+-msgstr "Estilo do display"
++msgstr "Estilo de exibição"
+ 
+ #: settings/Menu/LayoutTweaksPage.js:830
+ msgid ""
+@@ -579,7 +578,7 @@ msgstr "Categorias Extras"
+ 
+ #: settings/Menu/VisualSettings.js:254
+ msgid "Extra Large"
+-msgstr "Extra Largo"
++msgstr "Muito grande"
+ 
+ #: settings/Menu/SearchOptionsPage.js:24
+ msgid "Extra Search Providers"
+@@ -682,7 +681,7 @@ msgstr "Grade"
+ 
+ #: settings/Menu/VisualSettings.js:184
+ msgid "Grid Menu Items"
+-msgstr "Items do menu em grade"
++msgstr "Itens do menu em grade"
+ 
+ #: settings/Menu/LayoutTweaksPage.js:488 settings/Menu/VisualSettings.js:35
+ msgid "Height"
+@@ -698,11 +697,11 @@ msgstr "Oculto"
+ 
+ #: settings/GeneralPage.js:145
+ msgid "Hide Overview on Startup"
+-msgstr "Ocultar 'overview' na inicialização"
++msgstr "Ocultar o panorama de atividades na inicialização"
+ 
+ #: settings/Menu/SearchOptionsPage.js:69
+ msgid "Highlight search result terms"
+-msgstr "Marcar resultados da pesquisa"
++msgstr "Destacar os termos da pesquisa nos resultados"
+ 
+ #: placeDisplay.js:114 placeDisplay.js:362
+ #: settings/Menu/LayoutTweaksPage.js:540 settings/Menu/LayoutTweaksPage.js:575
+@@ -750,7 +749,7 @@ msgstr "Atalho inválido"
+ #: settings/Menu/VisualSettings.js:179 settings/Menu/VisualSettings.js:182
+ #: settings/Menu/VisualSettings.js:253
+ msgid "Large"
+-msgstr "Largo"
++msgstr "Grande"
+ 
+ #: constants.js:420
+ msgid "Launcher"
+@@ -853,7 +852,7 @@ msgstr "Distância entre o menu e o cant
+ 
+ #: settings/Menu/ThemePage.js:176
+ msgid "Menu Items Styling"
+-msgstr "Estilo dos ítems do menu"
++msgstr "Estilo dos itens do menu"
+ 
+ #: settings/MenuPage.js:40
+ msgid "Menu Layout"
+@@ -987,7 +986,7 @@ msgstr "Nada ainda!"
+ 
+ #: settings/AboutPage.js:93
+ msgid "OS Name"
+-msgstr "Nome do OS"
++msgstr "Nome do sistema operacional"
+ 
+ #: settings/Menu/ListOtherPage.js:41 settings/Menu/VisualSettings.js:110
+ #: settings/Menu/VisualSettings.js:176 settings/Menu/VisualSettings.js:249
+@@ -1004,7 +1003,7 @@ msgstr "Abrir janela"
+ 
+ #: settings/GeneralPage.js:178
+ msgid "Open on Primary Monitor"
+-msgstr "Abrir no monitorp primário"
++msgstr "Abrir no monitor principal"
+ 
+ #: settings/Menu/ListOtherPage.js:45
+ msgid "Override Display Style"
+@@ -1020,7 +1019,7 @@ msgstr "Substituir localização do menu
+ 
+ #: settings/Menu/VisualSettings.js:155
+ msgid "Override Menu Rise"
+-msgstr "Substituir menu 'subir'"
++msgstr "Personalizar o afastamento do menu"
+ 
+ #: settings/Menu/ThemePage.js:42
+ msgid "Override Theme"
+@@ -1149,7 +1148,7 @@ msgstr "Remover dos recentes"
+ #: settings/Menu/SubPage.js:59 settings/MenuButtonPage.js:36
+ #, javascript-format
+ msgid "Reset all %s settings?"
+-msgstr "Redefinir todas as configurações %s"
++msgstr "Redefinir todas as configurações de %s?"
+ 
+ #: settings/Menu/SubPage.js:54 settings/MenuButtonPage.js:28
+ msgid "Reset settings"
+@@ -1161,7 +1160,7 @@ msgstr "Reiniciar..."
+ 
+ #: settings/Menu/ThemePage.js:43 settings/MenuButtonPage.js:205
+ msgid "Results may vary with third party themes"
+-msgstr "Resultador podem váriar com temas de terceiros"
++msgstr "Os resultados podem variar com temas de terceiros"
+ 
+ #: settings/GeneralPage.js:44 settings/GeneralPage.js:70
+ #: settings/Menu/LayoutTweaksPage.js:604
+@@ -1170,7 +1169,7 @@ msgstr "Direita"
+ 
+ #: settings/Menu/VisualSettings.js:76
+ msgid "Right-Panel Width"
+-msgstr "Largura do painel esquerdo"
++msgstr "Largura do painel direito"
+ 
+ #: settings/Menu/LayoutTweaksPage.js:149
+ msgid "Round"
+@@ -1219,7 +1218,7 @@ msgstr "Opções de pesquisa"
+ 
+ #: settings/Menu/LayoutTweaksPage.js:438 settings/Menu/LayoutTweaksPage.js:592
+ msgid "Search Results Display Style"
+-msgstr "Estilo do display dos resultados de pesquisa"
++msgstr "Estilo de exibição dos resultados da pesquisa"
+ 
+ #: settings/Menu/SearchOptionsPage.js:35
+ msgid "Search for open windows across all workspaces"
+@@ -1342,7 +1341,7 @@ msgstr "Quadrado"
+ 
+ #: settings/GeneralPage.js:132
+ msgid "Standalone Runner Menu"
+-msgstr "Menu 'runner' standalone"
++msgstr "Menu do Runner independente"
+ 
+ #: settings/GeneralPage.js:298
+ msgid "Super"
+@@ -1387,11 +1386,11 @@ msgstr "Título"
+ #: settings/Menu/LayoutTweaksPage.js:168 settings/Menu/LayoutTweaksPage.js:421
+ #: settings/Menu/LayoutTweaksPage.js:842
+ msgid "Top"
+-msgstr "Encima"
++msgstr "Em cima"
+ 
+ #: settings/Menu/VisualSettings.js:111
+ msgid "Top Centered"
+-msgstr "Centralizado"
++msgstr "Centro da borda superior"
+ 
+ #: constants.js:419
+ msgid "Touch"
+@@ -1403,7 +1402,7 @@ msgstr "Tradicional"
+ 
+ #: settings/Menu/VisualSettings.js:56 settings/Menu/VisualSettings.js:77
+ msgid "Traditional Layouts"
+-msgstr "Layouts tradicionaiss"
++msgstr "Layouts tradicionais"
+ 
+ #: constants.js:427
+ msgid "Tweaks"
+@@ -1441,7 +1440,7 @@ msgstr "O que deve aparecer no menu de c
+ 
+ #: settings/MenuPage.js:84
+ msgid "What should show on the menu?"
+-msgstr "O que deve aparecer no meny?"
++msgstr "O que deve aparecer no menu?"
+ 
+ #: constants.js:388
+ msgid "Whisker"
+@@ -1458,7 +1457,7 @@ msgstr "Largura"
+ 
+ #: settings/Menu/VisualSettings.js:97
+ msgid "Width Offset"
+-msgstr "Offset da largura"
++msgstr "Ajuste da largura"
+ 
+ #: settings/AboutPage.js:106
+ msgid "Windowing System"
+@@ -1476,6 +1475,550 @@ msgstr "a.z."
+ msgid "tognee"
+ msgstr "tognee"
+ 
++#: src/menulayouts/pop.js:1013 src/prefsWidgets.js:94
++#: src/settings/aboutPage.js:404 src/settings/generalPage.js:321
++#: src/settings/iconChooserDialog.js:265
++#: src/settings/menuSettings/themingDialog.js:269
++msgid "Cancel"
++msgstr "Cancelar"
++
++#. TRANSLATORS: 'PROJECT_NAME' Version
++#: src/settings/aboutPage.js:79
++#, javascript-format
++msgid "%s Version"
++msgstr "Versão do %s"
++
++#. TRANSLATORS: 'PROJECT_NAME' - Release Notes
++#: src/settings/aboutPage.js:88
++#, javascript-format
++msgid "%s - Release Notes"
++msgstr "%s - Notas de lançamento"
++
++#: src/settings/aboutPage.js:90
++msgid "What's New"
++msgstr "Novidades"
++
++#: src/settings/aboutPage.js:105
++msgid "Failed to load 'What's New' content."
++msgstr "Não foi possível carregar o conteúdo de “Novidades”."
++
++#: src/settings/aboutPage.js:139
++msgid "Message Tray Update Notification"
++msgstr "Notificação de atualização na bandeja de mensagens"
++
++#: src/settings/aboutPage.js:140
++#, javascript-format
++msgid "Show a notification when %s receives an update."
++msgstr "Mostrar uma notificação quando o %s receber uma atualização."
++
++#. TRANSLATORS: 'PROJECT_NAME' on GitLab
++#: src/settings/aboutPage.js:191
++#, javascript-format
++msgid "%s on GitLab"
++msgstr "%s no GitLab"
++
++#: src/settings/aboutPage.js:194
++msgid "Report an Issue"
++msgstr "Relatar um problema"
++
++#. TRANSLATORS: 'PROJECT_NAME' Settings
++#: src/settings/aboutPage.js:204
++#, javascript-format
++msgid "%s Settings"
++msgstr "Configurações do %s"
++
++#: src/settings/aboutPage.js:214 src/settings/menuSettings/themingDialog.js:77
++msgid "Open"
++msgstr "Abrir"
++
++#: src/settings/aboutPage.js:269
++msgid "Brought to you by"
++msgstr "Desenvolvido por"
++
++#: src/settings/aboutPage.js:272
++msgid "ArcMenu maintainer and developer"
++msgstr "Mantenedor e desenvolvedor do ArcMenu"
++
++#: src/settings/aboutPage.js:274
++msgid "ArcMenu founder, maintainer, and digital art designer"
++msgstr "Fundador, mantenedor e designer de arte digital do ArcMenu"
++
++#: src/settings/aboutPage.js:276
++msgid "Developer"
++msgstr "Desenvolvedor"
++
++#: src/settings/aboutPage.js:280
++msgid "History"
++msgstr "História"
++
++#: src/settings/aboutPage.js:284
++msgid ""
++"<span size=\"small\">ArcMenu was first released in 2017 by Andy C. The "
++"original ArcMenu project can be found <a href=\"https://gitlab.com/LinxGem33/"
++"Arc-Menu\">here</a>.\n"
++"\n"
++"In 2017, ArcMenu started as a fork of the Zorin menu extension by <a "
++"href=\"https://zorin.com/os/Zorin\">Zorin OS</a>. As it's own separate "
++"project, ArcMenu rapidly began developing innovative features and quickly "
++"diverged away from Zorin menu thanks to the works of <a href=\"https://"
++"gitlab.com/LinxGem33\">Andy C</a>, <a href=\"https://gitlab.com/"
++"AndrewZaech\">Andrew Zaech</a>, <a href=\"https://github.com/"
++"lexruee\">Alexander Rüedlinger</a>, and other contributors. ArcMenu has been "
++"rewritten from the ground up since it's inception and has it's own separate, "
++"original, and unique code base, unrelated to that of Zorin menu.</span>"
++msgstr ""
++"<span size=\"small\">Andy C lançou a primeira versão do ArcMenu em 2017. O "
++"projeto original do ArcMenu está disponível <a "
++"href=\"https://gitlab.com/LinxGem33/Arc-Menu\">aqui</a>.\n"
++"\n"
++"Em 2017, o ArcMenu surgiu como uma derivação da extensão de menu do <a "
++"href=\"https://zorin.com/os/Zorin\">Zorin OS</a>. Como projeto "
++"independente, o ArcMenu logo ganhou recursos inovadores e se diferenciou "
++"do menu do Zorin graças ao trabalho de <a "
++"href=\"https://gitlab.com/LinxGem33\">Andy C</a>, <a "
++"href=\"https://gitlab.com/AndrewZaech\">Andrew Zaech</a>, <a "
++"href=\"https://github.com/lexruee\">Alexander Rüedlinger</a> e outros "
++"colaboradores. Desde então, o ArcMenu foi totalmente reescrito e hoje tem "
++"uma base de código própria e original, sem relação com a do menu do "
++"Zorin.</span>"
++
++#: src/settings/aboutPage.js:298
++msgid "Contributions by"
++msgstr "Contribuições de"
++
++#: src/settings/aboutPage.js:301
++msgid "Contributors"
++msgstr "Colaboradores"
++
++#: src/settings/aboutPage.js:303
++msgid "Translators"
++msgstr "Tradutores"
++
++#: src/settings/aboutPage.js:307
++msgid "Artwork by"
++msgstr "Arte por"
++
++#: src/settings/aboutPage.js:310
++msgid "ArcMenu logo and other ArcMenu icon assets"
++msgstr "Logotipo e outros ícones do ArcMenu"
++
++#: src/settings/aboutPage.js:312
++msgid "Modification and creation of some ArcMenu icon assets"
++msgstr "Modificação e criação de alguns ícones do ArcMenu"
++
++#: src/settings/aboutPage.js:315 src/settings/aboutPage.js:316
++msgid "Legal"
++msgstr "Informações legais"
++
++#: src/settings/aboutPage.js:322
++msgid "This program comes with absolutely no warranty."
++msgstr "Este programa não oferece nenhuma garantia."
++
++#: src/settings/aboutPage.js:324
++msgid "GNU General Public License, version 2 or later"
++msgstr "Licença Pública Geral GNU, versão 2 ou posterior"
++
++#. TRANSLATORS: this is the program license url; the string contains the name of the license as link text.
++#: src/settings/aboutPage.js:324
++#, javascript-format
++msgid "See the <a href=\"%s\">%s</a> for details."
++msgstr "Consulte a <a href=\"%s\">%s</a> para obter mais detalhes."
++
++#: src/settings/donatePage.js:12 src/updateNotifier.js:87
++msgid "Donate"
++msgstr "Fazer uma doação"
++
++#: src/settings/donatePage.js:22
++#, javascript-format
++msgid "Help Support %s"
++msgstr "Ajude a manter o %s"
++
++#: src/settings/donatePage.js:23 src/updateNotifier.js:75
++#, javascript-format
++msgid ""
++"Thank you for using %s! If you enjoy it and would like to help support its "
++"continued development, please consider making a donation."
++msgstr "Obrigado por usar o %s! Se você gosta dele e quer ajudar a manter o desenvolvimento, considere fazer uma doação."
++
++#: src/settings/donatePage.js:30
++msgid "Donate via Buy Me a Coffee"
++msgstr "Doar pelo Buy Me a Coffee"
++
++#: src/settings/donatePage.js:42
++#, javascript-format
++msgid ""
++"A huge thank you to everyone who has supported %s! Your support helps keep "
++"%s going. It is truly appreciated!"
++msgstr "Muito obrigado a todos que já apoiaram o %s! Sua ajuda mantém o %s em desenvolvimento. Agradecemos muito o seu apoio!"
++
++#: src/settings/generalPage.js:180
++msgid "Hide Overview when ArcMenu Opens"
++msgstr "Ocultar o panorama de atividades ao abrir o ArcMenu"
++
++#: src/settings/generalPage.js:248 src/settings/generalPage.js:409
++msgid "Disabled"
++msgstr "Desativado"
++
++#: src/settings/generalPage.js:269
++msgid "ArcMenu Hotkeys"
++msgstr "Atalhos de teclado do ArcMenu"
++
++#: src/settings/generalPage.js:269
++msgid "Standalone Runner Hotkeys"
++msgstr "Atalhos de teclado do Runner independente"
++
++#: src/settings/generalPage.js:342
++msgid "Active Hotkeys"
++msgstr "Atalhos de teclado ativos"
++
++#: src/settings/generalPage.js:348
++msgid "Hotkey Options"
++msgstr "Opções de atalhos de teclado"
++
++#: src/settings/generalPage.js:361
++msgid "Super Hotkeys Override GNOME Overview Hotkey"
++msgstr "Atalhos com a tecla Super substituem o atalho do panorama de atividades do GNOME"
++
++#: src/settings/generalPage.js:386
++msgid "Type on your keyboard to add a new hotkey."
++msgstr "Pressione as teclas que deseja usar para o novo atalho."
++
++#: src/settings/generalPage.js:421
++msgid "Add Hotkey"
++msgstr "Adicionar atalho de teclado"
++
++#: src/settings/generalPage.js:492
++#, javascript-format
++msgid "Conflict with <b>%s</b> hotkey"
++msgstr "Conflito com o atalho de teclado <b>%s</b>"
++
++#: src/settings/generalPage.js:640
++msgid "Standlone Runner"
++msgstr "Runner independente"
++
++#: src/settings/iconChooserDialog.js:43 src/settings/iconChooserDialog.js:266
++msgid "Select"
++msgstr "Selecionar"
++
++#: src/settings/iconChooserDialog.js:58
++msgid "Search icons…"
++msgstr "Pesquisar ícones…"
++
++#: src/settings/iconChooserDialog.js:102
++msgid "Browse Files..."
++msgstr "Procurar arquivos..."
++
++#: src/settings/iconChooserDialog.js:183 src/settings/iconChooserDialog.js:189
++msgid "All"
++msgstr "Todos"
++
++#: src/settings/iconChooserDialog.js:186
++msgid "Type"
++msgstr "Tipo"
++
++#: src/settings/iconChooserDialog.js:190
++msgid "Extension"
++msgstr "Extensão"
++
++#: src/settings/iconChooserDialog.js:191
++msgid "Distros"
++msgstr "Distribuições"
++
++#: src/settings/iconChooserDialog.js:193
++msgid "Category"
++msgstr "Categoria"
++
++#: src/settings/iconChooserDialog.js:207
++msgid "Filter"
++msgstr "Filtrar"
++
++#: src/settings/menuButtonPage.js:52
++msgid "Appearance"
++msgstr "Aparência"
++
++#: src/settings/menuButtonPage.js:171
++msgid "Choose a New Icon"
++msgstr "Escolher um novo ícone"
++
++#: src/settings/menuButtonPage.js:207
++msgid "Click Options"
++msgstr "Opções de clique"
++
++#: src/settings/menuButtonPage.js:213
++msgid "Context Menu"
++msgstr "Menu de contexto"
++
++#: src/settings/menuButtonPage.js:214
++msgid "None"
++msgstr "Nenhuma ação"
++
++#: src/settings/menuButtonPage.js:217
++msgid "Left Click"
++msgstr "Clique com o botão esquerdo"
++
++#: src/settings/menuButtonPage.js:227
++msgid "Right Click"
++msgstr "Clique com o botão direito"
++
++#: src/settings/menuButtonPage.js:237
++msgid "Middle Click"
++msgstr "Clique com o botão do meio"
++
++#: src/settings/menuButtonPage.js:249
++msgid "Styling"
++msgstr "Estilo"
++
++#: src/settings/menuPage.js:78
++msgid "Adjust less commonly used settings"
++msgstr "Ajustar configurações usadas com menos frequência"
++
++#: src/settings/menuSettings/fineTunePage.js:29
++msgid "Show Category Sub Menus"
++msgstr "Mostrar submenus das categorias"
++
++#: src/settings/menuSettings/fineTunePage.js:35
++msgid "Show Generic Application Names"
++msgstr "Mostrar nomes genéricos dos aplicativos"
++
++#: src/settings/menuSettings/fineTunePage.js:42
++msgid "Allow application labels to span multiple lines on grid style layouts"
++msgstr "Permitir que os rótulos dos aplicativos ocupem várias linhas nos layouts em grade"
++
++#: src/settings/menuSettings/fineTunePage.js:42
++msgid "Show Multi Lined Labels"
++msgstr "Mostrar rótulos em várias linhas"
++
++#: src/settings/menuSettings/fineTunePage.js:45
++msgid "Show Tooltips"
++msgstr "Mostrar dicas de ferramentas"
++
++#: src/settings/menuSettings/fineTunePage.js:49
++#: src/settings/menuSettings/fineTunePage.js:53
++msgid "For All Apps sections"
++msgstr "Nas seções “Todos os aplicativos”"
++
++#: src/settings/menuSettings/fineTunePage.js:49
++msgid "Group Apps Alphabetically on List Views"
++msgstr "Agrupar aplicativos em ordem alfabética nas listas"
++
++#: src/settings/menuSettings/fineTunePage.js:53
++msgid "Group Apps Alphabetically on Grid Views"
++msgstr "Agrupar aplicativos em ordem alfabética nas grades"
++
++#: src/settings/menuSettings/fineTunePage.js:56
++msgid "Activate App Window on Launch"
++msgstr "Ativar a janela do aplicativo ao iniciá-lo"
++
++#: src/settings/menuSettings/fineTunePage.js:57
++msgid ""
++"Launching an app activates its existing window if one is open; otherwise, it "
++"launches a new instance. Hold Ctrl while launching or middle-click to open a "
++"new window."
++msgstr "Ao iniciar um aplicativo, a janela existente é ativada. Se não houver uma janela aberta, uma nova instância será iniciada. Para abrir uma nova janela, mantenha Ctrl pressionada ao iniciar o aplicativo ou clique com o botão do meio."
++
++#: src/settings/menuSettings/fineTunePage.js:60
++msgid "Keep ArcMenu Open on Ctrl+Click"
++msgstr "Manter o ArcMenu aberto ao usar Ctrl+clique"
++
++#: src/settings/menuSettings/fineTunePage.js:61
++msgid ""
++"Prevents the menu from closing when activating items while holding Ctrl."
++msgstr "Impede que o menu se feche ao ativar itens com a tecla Ctrl pressionada."
++
++#: src/settings/menuSettings/fineTunePage.js:65
++msgid "Scrollview Options"
++msgstr "Opções de rolagem"
++
++#: src/settings/menuSettings/fineTunePage.js:69
++msgid "Scrollview Fade Effects"
++msgstr "Efeitos de esmaecimento na área de rolagem"
++
++#: src/settings/menuSettings/fineTunePage.js:74
++msgid "Show Scrollbars"
++msgstr "Mostrar barras de rolagem"
++
++#: src/settings/menuSettings/fineTunePage.js:81
++msgid "Overlay Scrollbars"
++msgstr "Sobrepor barras de rolagem ao conteúdo"
++
++#: src/settings/menuSettings/fineTunePage.js:85
++msgid "Icon Style"
++msgstr "Estilo dos ícones"
++
++#: src/settings/menuSettings/fineTunePage.js:93
++msgid "Category Icons"
++msgstr "Ícones das categorias"
++
++#: src/settings/menuSettings/fineTunePage.js:108
++msgid "Shortcut Icons"
++msgstr "Ícones dos atalhos"
++
++#: src/settings/menuSettings/fineTunePage.js:123
++msgid "Button Icons"
++msgstr "Ícones dos botões"
++
++#: src/settings/menuSettings/fineTunePage.js:138
++msgid "New Apps Tracker"
++msgstr "Monitor de novos aplicativos"
++
++#: src/settings/menuSettings/fineTunePage.js:142
++msgid "Enable"
++msgstr "Ativar"
++
++#: src/settings/menuSettings/layoutTweaksPage.js:118
++msgid "Avatar Shape"
++msgstr "Formato do avatar"
++
++#: src/settings/menuSettings/layoutTweaksPage.js:168
++msgid "Show User Avatar"
++msgstr "Mostrar avatar do usuário"
++
++#: src/settings/menuSettings/layoutTweaksPage.js:265
++msgid "Merge Top and Bottom Panels"
++msgstr "Unir os painéis superior e inferior"
++
++#: src/settings/menuSettings/layoutTweaksPage.js:303
++#: src/settings/menuSettings/layoutTweaksPage.js:876
++msgid "Max Frequent Apps"
++msgstr "Número máximo de aplicativos frequentes"
++
++#: src/settings/menuSettings/layoutTweaksPage.js:359
++msgid "Show Pinned Apps"
++msgstr "Mostrar aplicativos fixados"
++
++#: src/settings/menuSettings/layoutTweaksPage.js:541
++msgid "Static Height"
++msgstr "Altura fixa"
++
++#: src/settings/menuSettings/layoutTweaksPage.js:573
++msgid "Default"
++msgstr "Padrão"
++
++#: src/settings/menuSettings/layoutTweaksPage.js:588
++msgid "Show Configure Runner Button"
++msgstr "Mostrar botão de configuração do Runner"
++
++#: src/settings/menuSettings/layoutTweaksPage.js:718
++#: src/settings/menuSettings/layoutTweaksPage.js:993
++msgid "Extra Shortcuts Panel Width"
++msgstr "Largura do painel de atalhos extras"
++
++#: src/settings/menuSettings/layoutTweaksPage.js:847
++msgid "Pinned and Frequent Apps"
++msgstr "Aplicativos fixados e frequentes"
++
++#: src/settings/menuSettings/layoutTweaksPage.js:877
++msgid "0 = unlimited"
++msgstr "0 = sem limite"
++
++#: src/settings/menuSettings/layoutTweaksPage.js:890
++msgid "'All Apps' Button Action"
++msgstr "Ação do botão “Todos os aplicativos”"
++
++#: src/settings/menuSettings/layoutTweaksPage.js:941
++msgid ""
++"Display a category on the default menu view. Category must be enabled in "
++"ArcMenu Settings -> Menu -> Extra Categories section."
++msgstr "Exibir uma categoria na visualização padrão do menu. A categoria deve estar ativada em Configurações do ArcMenu → Menu → Categorias extras."
++
++#: src/settings/menuSettings/listPinnedPage.js:356
++#: src/settings/menuSettings/listPinnedPage.js:367
++msgid "Spacer"
++msgstr "Espaçador"
++
++#: src/settings/menuSettings/listPinnedPage.js:616
++msgid "Clear Icon"
++msgstr "Limpar ícone"
++
++#: src/settings/menuSettings/searchOptionsPage.js:27
++msgid "Hide Search Bar"
++msgstr "Ocultar barra de pesquisa"
++
++#: src/settings/menuSettings/searchOptionsPage.js:28
++msgid "The search bar hides when empty and appears when typing."
++msgstr "A barra de pesquisa fica oculta quando está vazia e aparece quando você digita."
++
++#: src/settings/menuSettings/visualSettings.js:89
++msgid "Top Left"
++msgstr "Canto superior esquerdo"
++
++#: src/settings/menuSettings/visualSettings.js:90
++msgid "Top Right"
++msgstr "Canto superior direito"
++
++#: src/settings/menuSettings/visualSettings.js:92
++msgid "Bottom Left"
++msgstr "Canto inferior esquerdo"
++
++#: src/settings/menuSettings/visualSettings.js:93
++msgid "Bottom Right"
++msgstr "Canto inferior direito"
++
++#: src/settings/menuSettings/visualSettings.js:94
++msgid "Left Centered"
++msgstr "Centro à esquerda"
++
++#: src/settings/menuSettings/visualSettings.js:95
++msgid "Right Centered"
++msgstr "Centro à direita"
++
++#: src/settings/menuSettings/visualSettings.js:96
++msgid "Monitor Centered"
++msgstr "Centro do monitor"
++
++#: src/settings/menuSettings/visualSettings.js:144
++msgid "Override Menu Item Icon Sizes"
++msgstr "Personalizar os tamanhos dos ícones dos itens do menu"
++
++#: src/settings/menuSettings/visualSettings.js:153
++msgid "Small Wide"
++msgstr "Pequeno e largo"
++
++#: src/settings/menuSettings/visualSettings.js:154
++msgid "Medium Wide"
++msgstr "Médio e largo"
++
++#: src/settings/menuSettings/visualSettings.js:155
++msgid "Large Wide"
++msgstr "Grande e largo"
++
++#: src/settings/menuSettings/visualSettings.js:183
++msgid "Menu items displayed in grid style"
++msgstr "Itens do menu exibidos em grade"
++
++#: src/settings/menuSettings/visualSettings.js:220
++#: src/settings/menuSettings/visualSettings.js:367
++msgid "Presets"
++msgstr "Predefinições"
++
++#: src/settings/menuSettings/visualSettings.js:227
++msgid "Grid Icon Size"
++msgstr "Tamanho dos ícones da grade"
++
++#: src/settings/menuSettings/visualSettings.js:228
++msgid "Width, Height, Icon Size"
++msgstr "Largura, altura e tamanho do ícone"
++
++#: src/settings/menuSettings/visualSettings.js:267
++msgid "Applications, pinned apps, and search results"
++msgstr "Aplicativos, aplicativos fixados e resultados da pesquisa"
++
++#: src/settings/menuSettings/visualSettings.js:274
++msgid "Menu items found in side panels on various layouts"
++msgstr "Itens de menu nos painéis laterais de vários layouts"
++
++#: src/settings/menuSettings/visualSettings.js:286
++msgid "Buttons"
++msgstr "Botões"
++
++#: src/settings/menuSettings/visualSettings.js:293
++msgid "Avatar, search icons, navigation icons"
++msgstr "Avatar, ícones de pesquisa e de navegação"
++
++#: src/settings/menuSettings/visualSettings.js:393
++msgid "Hide Icon"
++msgstr "Ocultar ícone"
++
+ #~ msgid "Active Background Color"
+ #~ msgstr "Cor de fundo quando ativo"
+ 
+@@ -1513,9 +2056,6 @@ msgstr "tognee"
+ #~ msgid "Adjust the right-panel width"
+ #~ msgstr "Ajusta a largura do painel direito"
+ 
+-#~ msgid "All"
+-#~ msgstr "Tudo"
+-
+ #~ msgid "All Applications"
+ #~ msgstr "Todos os Aplicativos"
+ 
+@@ -1535,9 +2075,6 @@ msgstr "tognee"
+ #~ msgid "App Indicator Label Color"
+ #~ msgstr "Cor do rótulo do indicador de aplicativo"
+ 
+-#~ msgid "Appearance"
+-#~ msgstr "Aparência"
+-
+ #~ msgid "Apply changes and set new hot corner action"
+ #~ msgstr "Aplica alterações e define uma nova ação do canto ativo"
+ 
+@@ -1607,9 +2144,6 @@ msgstr "tognee"
+ #~ msgid "Button appearance"
+ #~ msgstr "Aparência do botão"
+ 
+-#~ msgid "Buttons"
+-#~ msgstr "Botões"
+-
+ #~ msgid "Categories &amp; Applications"
+ #~ msgstr "Categorias &amp; Applicações"
+ 
+@@ -1688,9 +2222,6 @@ msgstr "tognee"
+ #~ msgid "Color"
+ #~ msgstr "Cor"
+ 
+-#~ msgid "Contributors"
+-#~ msgstr "Contribuidores"
+-
+ #~ msgid "Corner Radius"
+ #~ msgstr "Raio dos cantos"
+ 
+@@ -1753,9 +2284,6 @@ msgstr "tognee"
+ #~ msgid "Dash to Panel extension not running!"
+ #~ msgstr "A extensão Dash to Dock não está rodando!"
+ 
+-#~ msgid "Default"
+-#~ msgstr "Padrão"
+-
+ #~ msgid "Default Apps"
+ #~ msgstr "Aplicativos padrão"
+ 
+@@ -1798,9 +2326,6 @@ msgstr "tognee"
+ #~ msgid "Disable the border on the searchbox"
+ #~ msgstr "Desabilita a borda na caixa de pesquisa"
+ 
+-#~ msgid "Disabled"
+-#~ msgstr "Desabilitado"
+-
+ #~ msgid "Display ArcMenu On"
+ #~ msgstr "Exibir o ArcMenu no"
+ 
+@@ -1922,9 +2447,6 @@ msgstr "tognee"
+ #~ msgid "Hotkey Activation"
+ #~ msgstr "Ativação da tecla de atalho"
+ 
+-#~ msgid "Hotkey Options"
+-#~ msgstr "Opções da tecla de atalho"
+-
+ #~ msgid "Hover Background Color"
+ #~ msgstr "Cor de fundo ao passar o mouse"
+ 
+@@ -2066,15 +2588,9 @@ msgstr "tognee"
+ #~ msgid "More"
+ #~ msgstr "Mais"
+ 
+-#~ msgid "New Apps Tracker"
+-#~ msgstr "Monitor de novos aplicativos"
+-
+ #~ msgid "New Window"
+ #~ msgstr "Nova janela"
+ 
+-#~ msgid "None"
+-#~ msgstr "Nenhuma"
+-
+ #~ msgid "OS"
+ #~ msgstr "SO"
+ 
+@@ -2108,9 +2624,6 @@ msgstr "tognee"
+ #~ msgid "Preset commands"
+ #~ msgstr "Comandos predefinidos"
+ 
+-#~ msgid "Presets"
+-#~ msgstr "Predefinições"
+-
+ #~ msgid "Quick Links"
+ #~ msgstr "Links rápidos"
+ 
+@@ -2308,9 +2821,6 @@ msgstr "tognee"
+ #~ "Layouts tradicionais usam um estilo familiar e possuem uma experiência de "
+ #~ "usuário tradicional."
+ 
+-#~ msgid "Translators"
+-#~ msgstr "Tradutores"
+-
+ #~ msgid "Trash"
+ #~ msgstr "Lixeira"
+ 
+Index: gnome-shell-extension-arc-menu/src/settings/aboutPage.js
+===================================================================
+--- gnome-shell-extension-arc-menu.orig/src/settings/aboutPage.js
++++ gnome-shell-extension-arc-menu/src/settings/aboutPage.js
+@@ -102,7 +102,7 @@ class ArcMenuAboutPage extends Adw.Prefe
+                 (_match, indent) => indent ? `${indent}◦ ` : '• '
+             );
+         } catch {
+-            releaseNotes = "Failed to load 'What's New' content.";
++            releaseNotes = _("Failed to load 'What's New' content.");
+         }
+ 
+         const releaseNotesLabel = new Gtk.Label({
+@@ -269,11 +269,11 @@ class ArcMenuAboutPage extends Adw.Prefe
+             title: _('Brought to you by'),
+         });
+         creditsPage.add(codeByGroup);
+-        const creditsRow1 = this._createLinkRow('Andrew Zaech (2019 - current)', 'https://gitlab.com/AndrewZaech', 'ArcMenu maintainer and developer');
++        const creditsRow1 = this._createLinkRow('Andrew Zaech (2019 - current)', 'https://gitlab.com/AndrewZaech', _('ArcMenu maintainer and developer'));
+         codeByGroup.add(creditsRow1);
+-        const creditsRow2 = this._createLinkRow('Andy C (2017 - 2020)', 'https://gitlab.com/LinxGem33', 'ArcMenu founder, maintainer, and digital art designer');
++        const creditsRow2 = this._createLinkRow('Andy C (2017 - 2020)', 'https://gitlab.com/LinxGem33', _('ArcMenu founder, maintainer, and digital art designer'));
+         codeByGroup.add(creditsRow2);
+-        const creditsRow3 = this._createLinkRow('Alexander Rüedlinger (2017)', 'https://github.com/lexruee', 'Developer');
++        const creditsRow3 = this._createLinkRow('Alexander Rüedlinger (2017)', 'https://github.com/lexruee', _('Developer'));
+         codeByGroup.add(creditsRow3);
+ 
+         const historyGroup = new Adw.PreferencesGroup({
+@@ -281,12 +281,12 @@ class ArcMenuAboutPage extends Adw.Prefe
+         });
+         creditsPage.add(historyGroup);
+ 
+-        const historyText = '<span size="small">ArcMenu was first released in 2017 by Andy C. The original ArcMenu project can be found <a href="https://gitlab.com/LinxGem33/Arc-Menu">here</a>.\n\n' +
++        const historyText = _('<span size="small">ArcMenu was first released in 2017 by Andy C. The original ArcMenu project can be found <a href="https://gitlab.com/LinxGem33/Arc-Menu">here</a>.\n\n' +
+                             'In 2017, ArcMenu started as a fork of the Zorin menu extension by <a href="https://zorin.com/os/Zorin">Zorin OS</a>. ' +
+                             "As it's own separate project, ArcMenu rapidly began developing innovative features and quickly diverged " +
+                             'away from Zorin menu thanks to the works of <a href="https://gitlab.com/LinxGem33">Andy C</a>, ' +
+                             '<a href="https://gitlab.com/AndrewZaech">Andrew Zaech</a>, <a href="https://github.com/lexruee">Alexander Rüedlinger</a>, and other contributors. ' +
+-                            "ArcMenu has been rewritten from the ground up since it's inception and has it's own separate, original, and unique code base, unrelated to that of Zorin menu.</span>";
++                            "ArcMenu has been rewritten from the ground up since it's inception and has it's own separate, original, and unique code base, unrelated to that of Zorin menu.</span>");
+ 
+         const historyRow = new Adw.ActionRow({
+             title: historyText,
+@@ -307,9 +307,9 @@ class ArcMenuAboutPage extends Adw.Prefe
+             title: _('Artwork by'),
+         });
+         creditsPage.add(artworkByGroup);
+-        const andycArtworkRow = this._createLinkRow('Andy C', 'https://gitlab.com/LinxGem33', 'ArcMenu logo and other ArcMenu icon assets');
++        const andycArtworkRow = this._createLinkRow('Andy C', 'https://gitlab.com/LinxGem33', _('ArcMenu logo and other ArcMenu icon assets'));
+         artworkByGroup.add(andycArtworkRow);
+-        const azArtworkRow = this._createLinkRow('Andrew Zaech', 'https://gitlab.com/AndrewZaech', 'Modification and creation of some ArcMenu icon assets');
++        const azArtworkRow = this._createLinkRow('Andrew Zaech', 'https://gitlab.com/AndrewZaech', _('Modification and creation of some ArcMenu icon assets'));
+         artworkByGroup.add(azArtworkRow);
+ 
+         const {subpage: legalSubPage, page: legalPage} = this._createSubPage(_('Legal'));
+@@ -384,7 +384,7 @@ class ArcMenuAboutPage extends Adw.Prefe
+             title: _(title),
+             activatable: true,
+             tooltip_text: uri,
+-            subtitle: subtitle ? _(subtitle) : null,
++            subtitle,
+         });
+         linkRow.connect('activated', () => {
+             Gtk.show_uri(this.get_root(), uri, Gdk.CURRENT_TIME);
